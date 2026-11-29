@@ -257,3 +257,49 @@ blockquote { margin: 0; padding: 0; }
 
 .contents-row a.pg::after { content: target-counter(attr(href), page); }
 .opener .opener-script { margin-bottom: 3mm; }
+
+/* ================= full-book additions ================= */
+.tag { display: inline-block; font-family: "Round"; font-weight: 800; font-size: 7.5pt; color: white; border-radius: 1.5mm; padding: 0 1.6mm; vertical-align: 0.15em; line-height: 1.5; }
+.tag-off { background: var(--official); } .tag-wb { background: var(--workbook); } .tag-warn { background: var(--cherry); }
+.win-body.pad { padding: 3mm 4mm 1mm 4mm; }
+.day-title .meta { string-set: blockhead "Översikt"; }
+.contents-phase a { color: white; border: none; }
+.contents-phase.p0 { background: #E8A0B4; } .contents-phase.p4 { background: #4FB39C; }
+.contents-row { padding: 1.1mm 2mm; }
+.contents-row .wk { width: 18mm; font-size: 10.5pt; }
+.contents-row .ttl { font-size: 10.6pt; }
+
+/* part openers */
+.part { text-align: center; padding-top: 18mm; }
+.part-kicker { font-family: "Pixel"; font-size: 11pt; color: var(--rose); }
+.part-title { font-family: "Round"; font-weight: 900; font-size: 40pt; color: var(--rose-deep); line-height: 1.1; margin: 3mm 0; }
+.part-sub { font-family: "Script"; font-size: 28pt; color: var(--rose); transform: rotate(-3deg); margin-bottom: 8mm; }
+.part-pic { width: 120mm; margin: 0 auto 8mm auto; transform: rotate(-2deg); }
+.part-lines { width: 140mm; margin: 0 auto; font-size: 12pt; color: var(--ink-soft); }
+
+/* week opener */
+.week-top { display: flex; gap: 6mm; align-items: center; margin-bottom: 5mm; }
+.week-top-txt { flex: 1; }
+.week-pic { width: 58mm; transform: rotate(3deg); }
+.week-meta { color: var(--ink-soft); margin: 1mm 0 0 0; }
+.week-foot { font-family: "Pixel"; font-size: 8pt; color: var(--rose-deep); margin-top: 2mm; }
+.week-intro { margin-top: 5mm; font-size: 10.6pt; }
+.week-objectives ul { padding-left: 5mm; }
+
+/* reference / test documents */
+.doc { break-before: page; }
+.doc-body h1 { break-before: page; font-family: "Round"; font-weight: 900; font-size: 20pt; color: white; background: var(--rose-deep); border-radius: 3mm; padding: 2mm 5mm; margin: 0 0 5mm 0; }
+.doc-body h2 { string-set: blockhead content(text); font-family: "Round"; font-weight: 900; font-size: 16pt; color: white; background: var(--rose); border-radius: 3mm; padding: 1.6mm 4.5mm; margin: 7mm 0 3.5mm 0; break-after: avoid; }
+.doc-body h3 { font-family: "Round"; font-weight: 800; font-size: 13pt; color: var(--rose-deep); border-bottom: 0.5mm dashed var(--pink); padding-bottom: 1mm; margin: 5mm 0 2.5mm 0; break-after: avoid; }
+.doc-body h4 { font-family: "Round"; font-weight: 800; font-size: 11.5pt; color: var(--rose); margin: 4mm 0 2mm 0; break-after: avoid; }
+.day h4, .special h3, .special h4 { font-family: "Round"; font-weight: 800; color: var(--rose-deep); margin: 4mm 0 2mm 0; break-after: avoid; }
+.doc-body table { font-size: 10pt; }
+.doc-progress_tracker td { height: 8mm; }
+.doc-body blockquote, .day blockquote { margin: 0; }
+.rf { display: inline-block; margin-left: 4mm; font-family: "Round"; font-weight: 800; color: var(--rose); font-size: 10.5pt; }
+.key-intro { margin-top: 4mm; }
+.special { margin-top: 4mm; }
+code { font-family: "Pixel"; font-size: 9.5pt; color: var(--rose-deep); }
+pre { white-space: pre-wrap; font-family: "Pixel"; font-size: 9pt; background: white; border: 0.4mm solid var(--line); border-radius: 2mm; padding: 2mm 3mm; }
+img { max-width: 100%; }
+td, th { overflow-wrap: anywhere; }
