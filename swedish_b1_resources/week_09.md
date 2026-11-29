@@ -120,7 +120,7 @@ The salesperson also offers insurance for €8 a month. Nadia declines. "I'll bu
 
 **1. Pronunciation (10 min):** *bättre, sämre, äldre, yngre, större, mindre, längre* — all stressed on the first syllable. *billigare* ('billigare). Shadow 10 comparisons.
 
-**2. Transcript — "Reklam i radion" (invented; listen twice).**
+**2. Transcript — "Reklam i radion" (invented; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -176,7 +176,7 @@ Questions: 1. Vilken produkt gäller reklamen? 2. Hur mycket lättare är den? 3
 | conclusion | *Om man väger fördelar och nackdelar … · Därför tycker jag att … är bättre. · Det beror på …* |
 
 **Common mistakes**
-1. ✗ *den billigast telefonen* → ✓ *den billigaste telefonen*. 2. ✗ *det bästa huset är …* ✓ correct! ✗ *bästa huset* (without *det* — OK in fixed expressions: *bästa vän*, but normally *det bästa huset*). 3. ✗ *Den är den billigaste* is fine; ✗ *Den är billigaste* → ✓ *billigast*.
+1. ✗ *den billigast telefonen* → ✓ *den billigaste telefonen*. 2. ✗ *bästa huset är …* → ✓ *det bästa huset är …* (without *den/det* only in fixed expressions such as *min bästa vän*, *bästa sättet att …* in speech). 3. ✗ *Den är den billigaste* is fine; ✗ *Den är billigaste* → ✓ *billigast*.
 
 **Exercise A — superlative + definite.** 1. the cheapest ticket 2. the best restaurant 3. the oldest house 4. the smallest room 5. the most interesting book 6. most people
 
@@ -239,7 +239,7 @@ Elin calculates. The cheapest three-room flat they have seen costs €210,000. "
 
 **1. Pronunciation (10 min):** *-aste*: *'billigaste, 'vanligaste, 'klokaste*. Irregular: *'bästa, 'största, 'äldsta*.
 
-**2. Transcript — "På resebyrån" (invented; listen twice).**
+**2. Transcript — "På resebyrån" (invented; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -315,7 +315,7 @@ Questions: 1. Vart ska Mai? 2. Vilket är det snabbaste alternativet? 3. Hur lå
 | att spara / slösa | to save / waste |
 
 **Common mistakes**
-1. ✗ *Hon pratar tydlig.* → ✓ *tydligt*. 2. ✗ *Jag arbetade i går hårt.* → ✓ *Jag arbetade hårt i går.* 3. ✗ *Jag har inte råd att* … ✓ correct is *Jag har inte råd **med** en bil / **att** köpa en bil* — both fine. 4. ✗ *Jag ofta handlar* → ✓ *Jag handlar ofta*.
+1. ✗ *Hon pratar tydlig.* → ✓ *tydligt*. 2. ✗ *Jag arbetade i går hårt.* → ✓ *Jag arbetade hårt i går.* 3. *ha råd*: + **med** + noun (*Jag har inte råd med en bil*) or + **att** + infinitive (*Jag har inte råd att köpa en bil*) — ✗ *Jag har inte råd en bil*. 4. ✗ *Jag ofta handlar* → ✓ *Jag handlar ofta*.
 
 **Exercise A — make adverbs.** 1. snabb 2. försiktig 3. noggrann 4. tydlig 5. lugn 6. dålig 7. ärlig 8. billig (*billigt*) 9. hög 10. vacker
 
@@ -374,7 +374,7 @@ She also decides to pay the bills by e-invoice so that she never misses a due da
 
 **1. Numbers (10 min):** large numbers and money: *2 500 = tvåtusenfemhundra; 1 295 = (ett)tusentvåhundranittiofem; 210 000 = tvåhundratiotusen; 0,5 % = noll komma fem procent.* Say 10 numbers.
 
-**2. Transcript — "Banken ringer" (invented; listen twice).**
+**2. Transcript — "Banken ringer" (invented; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -507,7 +507,7 @@ A week later he gets a new invoice: €128. "Thanks to the complaint we saved al
 
 **1. Pronunciation (10 min):** firm but polite tone: *Jag är inte nöjd med … · Jag vill att ni …* Practise with calm, clear stress.
 
-**2. Transcript — "Kundtjänst" (invented; listen twice).**
+**2. Transcript — "Kundtjänst" (invented; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -644,7 +644,7 @@ Many Ålanders are worried about the sea, because Åland depends on it — for f
 
 **1. Pronunciation (10 min):** long environment words: *över-göd-ning, alg-blom-ning, miljö-vänlig, av-lopp, livs-kvalitet*. Say each 3×.
 
-**2. Transcript — "Miljörapporten" (invented; listen twice).**
+**2. Transcript — "Miljörapporten" (invented; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -756,7 +756,7 @@ Therefore I believe politicians and retailers must act now. It is a small change
 
 **1. Pronunciation (10 min):** read the *insändare* aloud as a speech (record): pause after each connector.
 
-**2. Transcript — "Radiodebatt: Förbud mot plastpåsar?" (invented; listen twice).**
+**2. Transcript — "Radiodebatt: Förbud mot plastpåsar?" (invented; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 

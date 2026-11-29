@@ -125,4 +125,4 @@ ____________________________________________
 Monthly cumulative reviews: Day 28 ☐ · Day 56 ☐ · Day 84 ☐ · Day 112 ☐
 
 ## 9. YKI registration checklist
-☐ Registered on https://yki.opintopolku.fi/yki/ilmoittautuminen (15 Mar – 1 Apr 2027 16:00) · ☐ Swedish, intermediate level, 17 April 2027, Åland · ☐ Digital or paper? ____ · ☐ Confirmation e-mail saved · ☐ Valid passport / ID card / residence permit card · ☐ Test-centre instructions received · ☐ Special arrangements (if needed) applied for
+☐ Registered on https://yki.opintopolku.fi/yki/ilmoittautuminen (15 Mar – 1 Apr 2027 16:00) · ☐ Swedish, intermediate level, 17 April 2027, Åland · ☐ Listed as a digital test? ____ (OPH: all Swedish tests in spring 2027 are digital) · ☐ Payment made before the due date (payment link valid 1–3 days) · ☐ Confirmation e-mail saved · ☐ Valid passport / ID card / residence permit card · ☐ Test-centre instructions received · ☐ Special arrangements (if needed) applied for

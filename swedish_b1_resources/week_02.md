@@ -9,7 +9,8 @@
 - Numbers, prices, dates; *mycket/många, lite/få*.
 - Shop and ask about prices in a roleplay; describe people, clothes and objects.
 
-**Action this week:** Wednesday 9 December at 10:00 — registration opens for the Medis course *Svenska B1.2, förberedelsekurs inför Allmänna språkexamen* (starts 9 Feb 2027): https://www.medis.ax/kurser/2816-445105-svenska-b1-2-forberedelsekurs-infor-allmanna-sprakexamen (prerequisite B1.1 — by February you will be in Phase 2; check with Medis whether they accept you).
+**Action this week:** Wednesday 9 December at 10:00 — registration opens for the Medis course *Svenska B1.2, förberedelsekurs inför Allmänna språkexamen* (8 Tuesdays 16:30–18:00 from 9 Feb 2027, 48 €; registration open until 24 Feb 2027 10:00): https://www.medis.ax/kurser/2816-445105-svenska-b1-2-forberedelsekurs-infor-allmanna-sprakexamen
+> ⚠️ **The prerequisite is B1.1.** You start this programme at A1, and in February you will still be in Phase 2 (A2 → B1), so you **do not automatically qualify**. Don't register blindly: e-mail Medis (medis@mariehamn.ax) — in simple Swedish, a good writing exercise — describe your level and your plan, and ask whether the course suits you or which course they recommend. See [master program §3.3](../SWEDISH_B1_MASTER_PROGRAM.md#33-medis-mariehamns-stads-vuxeninstitut).
 
 ---
 
@@ -115,7 +116,7 @@ Nadia pays by card. Everything costs thirty-two euros. "Do you want the receipt?
 
 **1. Pronunciation (10 min):** plural endings are unstressed — *flick-or, bil-ar, tomat-er* (here stress stays on *-mat-*). Say: *gurkor, bananer, äpplen, påsar, kvitton, köer*.
 
-**2. Transcript — "I kassan"** (listen twice).
+**2. Transcript — "I kassan" (15 min).** (listen twice).
 
 <details><summary>Transcript</summary>
 
@@ -252,7 +253,7 @@ After twenty minutes the food is ready. They sit down at the table. "Mm, this is
 
 **1. Pronunciation (10 min):** *-orna, -arna, -erna*: stress stays on the first syllable — *'flickorna, 'bilarna, to'materna*. Say 10 definite plurals from today.
 
-**2. Transcript — "Dagens recept" (a radio cooking tip; listen twice).**
+**2. Transcript — "Dagens recept" (a radio cooking tip; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -381,7 +382,7 @@ When they go out it is snowing. Nadia is happy. Her new clothes are warm, and th
 
 **1. Pronunciation (10 min):** *-t* changes the vowel length: *vit* (long i) → *vitt* (short i); *röd* (long ö) → *rött* (short ö); *god* → *gott*. Say the pairs.
 
-**2. Transcript — "Väderprognos" (weather forecast; listen twice).**
+**2. Transcript — "Väderprognos" (weather forecast; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -501,7 +502,7 @@ Inside the boat there is a small kitchen, two narrow beds and a table. On the wa
 
 **1. Pronunciation (10 min):** the double definite has a rhythm: *den 'stora 'bilen, det 'lilla 'huset* — stress on the adjective and the noun, not on *den/det*.
 
-**2. Transcript — "Hittegods" (lost property at the ferry terminal; listen twice).**
+**2. Transcript — "Hittegods" (lost property at the ferry terminal; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -630,7 +631,7 @@ Ten minutes later Tomás comes. He is red in the face. "Thank you! Without my ke
 
 **1. Pronunciation (10 min):** *min* (long i) vs *mitt* (short i); *din/ditt*. *hennes* is stressed on the first syllable. Say: *min mamma, mitt namn, mina vänner, hennes hund, deras hus.*
 
-**2. Transcript — "På kaféet"** (listen twice).
+**2. Transcript — "På kaféet" (15 min).** (listen twice).
 
 <details><summary>Transcript</summary>
 
@@ -757,7 +758,7 @@ At four o'clock it gets dark and the lights come on. A choir sings Christmas son
 
 **1. Numbers in speech (10 min):** people often say *sjuttifem* (75), *nittinie* (99), *tjugotre* as "tjugetre". Practise: 12,50 · 37,90 · 99 · 1 450 · 2027.
 
-**2. Transcript — "Erbjudanden" (shop announcements; listen twice; write prices in digits).**
+**2. Transcript — "Erbjudanden" (shop announcements; listen twice; write prices in digits) (15 min).**
 
 <details><summary>Transcript</summary>
 

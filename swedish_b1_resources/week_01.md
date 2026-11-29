@@ -212,7 +212,7 @@ My neighbour is called Göran. He is retired and he has an old boat. He always s
 
 **1. Pronunciation (10 min).** Long and short vowels in verbs: *heter* (long e), *talar* (long a), *bor* (long o = "oo"), *kommer* (short o = å-like), *flyttar* (short y), *läser* (long ä). Say each 5 times, slowly then fast.
 
-**2. Transcript — "Vid postlådan"** (listen twice without reading; then answer).
+**2. Transcript — "Vid postlådan" (10 min).** (listen twice without reading; then answer).
 
 <details><summary>Transcript (for the reader / TTS)</summary>
 
@@ -366,7 +366,7 @@ The rent is not cheap, but Nadia likes it there. "The flat is my home now," she 
 
 **1. Pronunciation (10 min) — the sj-sound and tj-sound in home words:** *kök, kylskåp, skön, sked, skåp, sju, tjock*. Is it sj, tj or k? (*kök* = tj, *kylskåp* = tj + sk, *skön* = sj, *sked* = sj, *skåp* = sk, *sju* = sj, *tjock* = tj).
 
-**2. Transcript — "Lägenhet att hyra"** (a phone call; listen twice).
+**2. Transcript — "Lägenhet att hyra" (15 min).** (a phone call; listen twice).
 
 <details><summary>Transcript</summary>
 
@@ -512,7 +512,7 @@ After the lesson Mai asks: "Do you want to have coffee with me?" "Yes, I'd love 
 
 **1. Intonation (10 min).** In Swedish, questions with question words usually **fall** at the end, like statements. Yes/no questions often rise a little. Read with your reader: *Var bor du? ↘ / Bor du här? ↗*
 
-**2. Transcript — "I pausen"** (listen twice).
+**2. Transcript — "I pausen" (15 min).** (listen twice).
 
 <details><summary>Transcript</summary>
 
@@ -648,7 +648,7 @@ On Sundays Nadia doesn't work. Then she sleeps in and walks by the sea.
 
 **1. Numbers (15 min).** Learn and say: 0 noll, 1 ett/en, 2 två, 3 tre, 4 fyra, 5 fem, 6 sex, 7 sju, 8 åtta, 9 nio (often "nie"), 10 tio (often "tie"), 11 elva, 12 tolv, 13 tretton, 14 fjorton, 15 femton, 16 sexton, 17 sjutton, 18 arton, 19 nitton, 20 tjugo (often "tjugu"/"tjuge"), 30 trettio ("tretti"), 40 fyrtio ("förti"), 50 femtio, 60 sextio, 70 sjuttio, 80 åttio, 90 nittio, 100 (ett) hundra, 1000 (ett) tusen.
 
-**2. Transcript — "Tider"** (listen twice; write the times in digits).
+**2. Transcript — "Tider" (10 min).** (listen twice; write the times in digits).
 
 <details><summary>Transcript</summary>
 
@@ -779,7 +779,7 @@ Göran is also a friend. He has no children, but he has a cat. It is called Kapt
 
 **1. Pronunciation (10 min):** reduced pronouns. Listen/say: *Jag ser dej. — Ring mej! — Vi träffar dom i morgon. — Hon gillar honom inte.* Write and say the spelling forms (*dig, mig, dem*).
 
-**2. Transcript — "Mamma ringer"** (telephone, listen twice).
+**2. Transcript — "Mamma ringer" (15 min).** (telephone, listen twice).
 
 <details><summary>Transcript</summary>
 

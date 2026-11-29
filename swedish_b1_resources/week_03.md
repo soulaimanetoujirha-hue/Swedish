@@ -114,7 +114,7 @@ Nadia says: "On Saturday I worked at the café. We sold loads of Lucia buns. On 
 
 **1. Pronunciation (10 min):** *-ade* has two syllables (*ar-be-ta-de*); in casual speech often shortened to "-a" (*jag jobba' i går*). Write it **-ade** always.
 
-**2. Transcript — "Måndagsprat"** (listen twice).
+**2. Transcript — "Måndagsprat" (15 min).** (listen twice).
 
 <details><summary>Transcript</summary>
 
@@ -261,7 +261,7 @@ In the afternoon they took the ferry back. Nadia slept almost all the way home. 
 
 **1. Pronunciation (10 min):** strong-verb vowel changes: *dricka – drack* (short i → short a), *sova – sov* (long å-sound), *äta – åt*, *se – såg* (long å), *gå – gick* (*gick* = "jick": g before i!). Say each pair 3 times.
 
-**2. Transcript — "Utrop ombord" (ferry announcements; invented ship; listen twice).**
+**2. Transcript — "Utrop ombord" (ferry announcements; invented ship; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -385,7 +385,7 @@ Nadia thanks him and offers Göran coffee. "You always help me," she says. "And 
 
 **1. Pronunciation (10 min):** *ska* is often "ska"/"sa", *skulle* = "skulle"; *måste* stress on first syllable; *kan inte* often sounds "kan'te". Shadow: *Jag kan inte komma. Får jag sitta här? Du behöver inte vänta.*
 
-**2. Transcript — "Ett samtal till bibliotekets kundtjänst" (listen twice).**
+**2. Transcript — "Ett samtal till bibliotekets kundtjänst" (listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -511,7 +511,7 @@ Nadia is happy. Last year she celebrated New Year alone in a new city. This year
 
 **1. Pronunciation (10 min):** *att* before an infinitive is often reduced to a short "å": *Jag tycker om å läsa.* Write *att*!
 
-**2. Transcript — "Inbjudan på telefonsvararen" (listen twice).**
+**2. Transcript — "Inbjudan på telefonsvararen" (listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -632,7 +632,7 @@ She arrived in Mariehamn on a rainy day in October. The first thing she saw was 
 
 **1. Pronunciation (10 min):** *sedan* → "sen"; *i går* → "igår"; *för två år sen*. Shadow 5 time expressions.
 
-**2. Transcript — "Tomás berättar" (a short life story; listen twice).**
+**2. Transcript — "Tomás berättar" (a short life story; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -753,7 +753,7 @@ The doctor is called Dr Lind. "Hi Nadia, what can I help you with?" Nadia explai
 
 **1. Pronunciation (10 min):** body parts — *huvud* (h-u-v-u-d, u twice!), *hals, mage, rygg, öra, öga, tand, knä* (k is pronounced: "k-nä"), *axel*. Say *Jag har ont i …* with each.
 
-**2. Transcript — "Telefonrådgivningen" (health advice line; listen twice).**
+**2. Transcript — "Telefonrådgivningen" (health advice line; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 

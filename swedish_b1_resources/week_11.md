@@ -10,7 +10,7 @@
 - Indefinite pronouns (*någon, ingen, varje, alla, själv, varandra …*).
 - **B1 checkpoint** in all four skills.
 
-**Medis:** if you registered for *Svenska B1.2, förberedelsekurs inför Allmänna språkexamen*, it starts **Tuesday 9 February (Day 72), 16:30–18:00**. The course complements Weeks 12–16. On course days, do Blocks 1–3 in the morning and Blocks 4–6 after the course, or count 90 minutes of the course as Blocks 4 + 5 (speaking/writing practice) — keep 4 hours in total.
+**Medis:** if Medis has accepted you for *Svenska B1.2, förberedelsekurs inför Allmänna språkexamen* (prerequisite **B1.1** — see [master program §3.3](../SWEDISH_B1_MASTER_PROGRAM.md#33-medis-mariehamns-stads-vuxeninstitut)), it starts **Tuesday 9 February (Day 72), 16:30–18:00**. The course complements Weeks 12–16. On course days, do all six blocks as usual (Blocks 1–3 in the morning, Blocks 4–6 before or after the course), **or** count the 90-minute course as Blocks 4 + 5 (45 min speaking + 30 min writing + 15 min of Block 6) and do the remaining 150 minutes of the day — always 240 minutes in total. If you are not on the course, nothing changes.
 
 ---
 
@@ -105,7 +105,7 @@ When he finally went ashore for good, he bought the little wooden boat *Maja* �
 
 **1. Long listening (20 min):** have the text *Sjömanshuset* read aloud (TTS or a person) **at normal speed** without looking. Note: dates, places, jobs. Then answer the comprehension questions again from listening only.
 
-**2. Transcript — "Göran i radion" (invented; listen twice).**
+**2. Transcript — "Göran i radion" (invented; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -138,7 +138,7 @@ Questions: 1. Hur länge har Göran varit sjöman? 2. Hur kommunicerade man med 
 ---
 
 <a id="day-72"></a>
-## Day 72 — Formal and informal register (Medis B1.2 starts today)
+## Day 72 — Formal and informal register (Medis B1.2 course starts today, if you were accepted)
 
 **Objectives:** recognise and produce formal and informal Swedish; write the same message in two registers.
 **Review:** D-1 = Day 71; D-3 = Day 69; D-7 = Day 65; D-14 = Day 58.
@@ -198,7 +198,7 @@ Questions: 1. Hur länge har Göran varit sjöman? 2. Hur kommunicerade man med 
 
 ### Block 3 — Listening (45 min)
 
-**1. Transcript — "Två samtal" (invented; listen twice).**
+**1. Transcript — "Två samtal" (invented; listen twice) (20 min).**
 
 <details><summary>Transcript</summary>
 
@@ -296,7 +296,7 @@ Questions: 1. List 5 informal and 5 formal expressions from the calls. 2. What d
 
 ### Block 3 — Listening (45 min)
 
-**1. Transcript — "Intervju i radion" (the same Mira, invented; listen twice — note-taking practice).**
+**1. Transcript — "Intervju i radion" (the same Mira, invented; listen twice — note-taking practice) (20 min).**
 
 <details><summary>Transcript</summary>
 
@@ -510,7 +510,7 @@ The week after, fourteen people come. Everyone has opinions: some want light col
 
 ### Block 3 — Listening (45 min)
 
-**1. Transcript — "Mötet" (invented; listen twice).**
+**1. Transcript — "Mötet" (invented; listen twice) (20 min).**
 
 <details><summary>Transcript</summary>
 
@@ -548,7 +548,9 @@ Questions: 1. Vad vill granne 1? Varför? 2. Vad frågar granne 2? 3. Hur mycket
 
 🟨 Workbook practice inspired by YKI task types. Strict timing, no dictionary.
 
-### Block 1 + Block 2 — Reading (60 min in total; the remaining 30 min go to correction and Block 6)
+### Block 1 + Block 2 — Reading (90 min: 60 min timed reading + 30 min correction and error analysis)
+
+After the 60 timed minutes, correct the reading part with the key and write, for every wrong answer, *why* the right option is right (30 min). Block 6 then corrects listening, speaking and writing.
 
 **Text 1 — Notice (multiple choice)**
 > **Biblioteket informerar: Ny självbetjäning**

@@ -180,7 +180,7 @@ The sections follow the official YKI topic categories (OPH framework 2011: A Per
 | (en) återvinning, att sortera, (ett) avfall, matavfall, sopor | | recycling, sort, waste, food waste, rubbish |
 | en återvinningsstation, ett återbruk | | recycling point, reuse shop |
 | en förorening, ett utsläpp, (en) övergödning, (en) algblomning | | pollution, emission, eutrophication, algal bloom |
-| (ett) plast, mikroplast | | plastic |
+| (en) plast, (en) mikroplast | plasten | plastic, microplastics |
 | (en) energi, (en) el, en solpanel, en värmepump | | energy, electricity, solar panel, heat pump |
 | (en) kollektivtrafik, en elbil, att cykla | | public transport, EV, cycle |
 | miljövänlig, hållbar | | eco-friendly, sustainable |

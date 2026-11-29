@@ -55,7 +55,7 @@ Notice: grade 3 allows mistakes. It does **not** require perfect grammar. It req
 2. **Follow one day at a time**, in order. Each day is in a week file in [`swedish_b1_resources/`](swedish_b1_resources/). Each day has six blocks (see [section 5](#5-the-daily-4-hour-schedule)).
 3. **Answer keys are at the end of each week file.** Do the exercise first, then check. Mark errors in your error log ([progress tracker](swedish_b1_resources/progress_tracker.md)).
 4. **Speak out loud every day.** Record yourself on your phone. Keep the recordings; you will compare Week 1 and Week 16.
-5. **Write by hand AND on a computer.** From Week 12, type most writing tasks, because YKI in Swedish is becoming digital (see [section 3](#3-verified-facts-yki-and-medis)).
+5. **Write by hand AND type on a computer.** Handwriting helps you remember new words, but **your YKI test on 17 April 2027 is digital** — you will type all three writing tasks. From Week 5, type at least one writing task per week (Day 7 writing test); from Week 12, type every exam-style text, without spell-check (see [section 3](#3-verified-facts-yki-and-medis)).
 6. **Day 7 of every week is a test day.** Record the scores. If a score is under the threshold, follow the [remedial system](#17-remedial-system) the following week.
 7. **Listening needs sound.** Many listening tasks in this workbook give you a *transcript* (a written text). A transcript is **not** audio. To turn it into listening practice you must: (a) ask a Swedish speaker to read it to you, or (b) use a Swedish text-to-speech voice (on your phone/computer choose a Swedish voice, e.g. "Svenska (Sverige)" or "Svenska (Finland)"), and listen **without looking** first. Every day also has a task with **real audio** from a verified source (Sveriges Radio, SVT, Yle, Ålands Radio, the official YKI sample files).
 
@@ -80,27 +80,32 @@ All facts below were checked on the official websites on **29 November 2026**. A
 | YKI has three levels: basic (grades 1–2), **intermediate (3–4)**, advanced (5–6). You choose the level. | OPH framework 2011; JYU |
 | Every test has **four subtests**, each assessed **separately**: listening comprehension (*hörförståelse/talförståelse*), speaking (*muntlig framställning/talproduktion*), reading comprehension (*läsförståelse/textförståelse*), writing (*skriftlig framställning*). | OPH; JYU; Medis |
 | YKI grade 3 ≈ CEFR B1; grade 4 ≈ B2. At intermediate level the result per subtest is *under 3*, *3* or *4*. | OPH framework; JYU |
-| The basic and intermediate tests take **about 5 hours** including breaks. Reading and writing are done in a classroom; listening and speaking usually in a language studio. | OPH "Before the YKI test" |
-| **No dictionary, phone, watch, or electronic devices** are allowed. Bring a valid passport / ID card / residence permit card (a driving licence is *not* accepted). | OPH |
-| Reading and listening task types: **multiple choice (A/B/C)**, **true/false (rätt/fel)**, **open questions** (answer in Swedish). Listening is usually heard **twice**. | OPH; JYU sample tests |
-| Writing: **three different tasks**, e.g. a message/e-mail, an opinion text (*insändare*), a complaint (*reklamation*) or application. | OPH framework; JYU sample tests |
-| Speaking (studio, recorded): sample task types include **Berätta** (1 minute to prepare, 1½ minutes to speak), **Samtal** (simulated conversation, replies of 10–25 seconds), **Situationer** (react to a situation, about 20 seconds). The framework also mentions **expressing an opinion**. | JYU sample tests; OPH framework |
+| **Your test is digital.** From the start of 2027 all YKI tests in Finnish and Swedish are taken **on a computer at the test centre** (you don't need your own computer); the tasks are similar to the pen-and-paper test. OPH lists the Swedish test on **17.4.2027 as a digital test**. Pen and paper only with granted special arrangements. | OPH news 19.11.2026; OPH test-day list |
+| The basic and intermediate tests take **about 5 hours** including breaks. Times stated in the official digital practice tests: **reading 60 min, writing 60 min (3 tasks), listening 45 min**; the speaking time is not stated. | OPH; official digital practice tests |
+| **No dictionary, phone, watch, or electronic devices** are allowed. Bring a valid passport / ID card / residence permit card (a driving licence or electronic ID is *not* accepted). | OPH |
+| Reading and listening task types: **multiple choice (A/B/C)**, **true/false (rätt/fel)**, **open questions** (answer in Swedish). In the digital listening test each task is heard **twice** on the recording and the file cannot be replayed. | OPH; JYU sample tests; digital practice test |
+| Writing: **three different tasks**, e.g. a message/e-mail or invitation, an opinion text (*insändare*), a complaint (*reklamation*) or application — typed, each with a minimum word count shown on screen. | OPH framework; JYU sample tests; digital practice test |
+| Speaking (recorded on the computer; each task can be answered only once; you cannot go back): sample task types include **Berätta** (1 minute to prepare, 1½ minutes to speak), **Samtal** (simulated conversation, replies of 10–25 seconds), **Situationer** (react to a situation, about 20 seconds). The framework also mentions **expressing an opinion**. | JYU sample tests; OPH framework |
 | Topics (same at all levels): me and my background, home and housing, shops and services, culture, travel, health and well-being, work, environment, society. | OPH |
-| **Digital YKI:** piloted November 2026. OPH: "YKI tests in Finnish and Swedish will become digital at the beginning of 2027." Your registration will show whether your test is digital or paper. OPH offers free **digital practice tests in Swedish** (reading, listening, writing, speaking). | OPH news 18.9.2026; OPH "Before the YKI test" |
+| OPH offers free **digital practice tests in Swedish** for all four subtests (reading, listening, writing, speaking) — used on Day 96 and in the bridge plan. Text size and contrast can be adjusted. | OPH "Before the YKI test"; practice tests |
 | **Citizenship:** you need grade **3 or higher** at intermediate level in Finnish or Swedish in one of these pairs: speaking + writing, listening + writing, or reading + speaking. | Migri; OPH |
-| Results take about **two months**. | OPH |
+| Results take about **two months**. Intermediate test fee: **190 €** (checked 29 Nov 2026). | OPH |
 
-**Not published on the pages checked:** the exact number of minutes per subtest and the exact scoring formula for reading/listening. This workbook therefore uses its **own practice timings**, clearly marked as such. Do not treat them as official.
+**Not published on the pages checked:** the speaking time, the number of tasks/items per subtest and the scoring formula for reading/listening. The workbook's mock exams use the official reading/writing/listening times; everything else (speaking time, number of items, points, "on track" thresholds) is a **workbook choice**, clearly marked as such. Do not treat it as official.
 
 ### 3.2 YKI in Åland
 
 - YKI is given in Åland **twice a year** (Medis).
-- **Next test: Saturday 17 April 2027.** Registration: **15 March 2027 – 1 April 2027 at 16:00** at https://yki.opintopolku.fi/yki/ilmoittautuminen (Medis YKI page).
+- **Next test: Saturday 17 April 2027 — digital test.** Registration: **15 March 2027 (from 10:00, OPH) – 1 April 2027 at 16:00 (Medis)** at https://yki.opintopolku.fi/yki/ilmoittautuminen. You pay with a payment link sent by e-mail, valid 1–3 days. Sources: Medis YKI page; OPH test-day list.
 
 ### 3.3 Medis (Mariehamns stads vuxeninstitut)
 
 - Website: https://www.medis.ax/ · YKI page: https://www.medis.ax/sfi/yki-sv
-- **Svenska B1.2, förberedelsekurs inför Allmänna språkexamen** (YKI preparation): 8 sessions, Tuesdays 16:30–18:00, starts **9 February 2027**, Mariehamn (Medis, Skarpansvägen 32), 48 €. Prerequisite: **B1.1**. Registration opens **9 December 2026 at 10:00**. The course covers the whole exam structure and all four subtests. The first session is a trial session.
+- **Svenska B1.2, förberedelsekurs inför Allmänna språkexamen** (YKI preparation), course code 445105 — official page: https://www.medis.ax/kurser/2816-445105-svenska-b1-2-forberedelsekurs-infor-allmanna-sprakexamen
+  - 8 sessions, **Tuesdays 16:30–18:00**, starts **9 February 2027**, Medis, Skarpansvägen 32, Mariehamn; **48 €**.
+  - Registration period: **9 December 2026 10:00 – 24 February 2027 10:00** (registration closes about three weeks after the start).
+  - Covers the whole exam structure and all four subtests. The first session is a trial session; if the course doesn't suit you, cancel **in writing before the second session** (e-mail medis@mariehamn.ax).
+  - ⚠️ **Prerequisite (*förkunskaper*): B1.1.** This course is designed for learners who **already have B1.1**. A learner who starts this programme at A1 will be finishing Phase 2 (A2 → B1) when the course begins on Day 72, so **you do not automatically qualify**. Before registering, **contact Medis** (medis@mariehamn.ax) to describe your level and ask whether the course suits you; Medis can also advise you on another course. The Day 77 B1 checkpoint (14 Feb) is a good moment to re-check your level — registration is still open until 24 Feb, but by then you would have missed the first sessions.
 - **Svenska för inflyttade (SFI):** full-time courses A1–B1.1. Application via AMS; you must be registered with AMS as a job seeker. Deadline 4 January 2027; planned start 1 March 2027.
 - Course descriptions in earlier Medis listings: **Svenska A2** — everyday situations, talking about work, family and health, expressing opinions and feelings. **Svenska B1** — talking about *arbete, hälsa, fritid, miljö, ekonomi och samhälle*; grammar including word order, adverbs and adjectives. (These pages were found in search results but no longer open; treat them as indicative.)
 
@@ -115,7 +120,7 @@ The dates assume you start on **Monday 30 November 2026**. If you start later, k
 | Week | Dates | Phase | Key events |
 |---|---|---|---|
 | 1 | 30 Nov – 6 Dec 2026 | 1 | Day 1 diagnostic test |
-| 2 | 7 – 13 Dec | 1 | **Day 10 (Wed 9 Dec) 10:00: register for Medis B1.2 YKI course.** Day 14 = Lucia (13 Dec) |
+| 2 | 7 – 13 Dec | 1 | **Day 10 (Wed 9 Dec) 10:00: Medis B1.2 YKI-course registration opens — prerequisite B1.1, contact Medis first to check eligibility (§3.3).** Day 14 = Lucia (13 Dec) |
 | 3 | 14 – 20 Dec | 1 | |
 | 4 | 21 – 27 Dec | 1 | Christmas week (stories follow the holiday). Day 28: Phase 1 exit test + monthly review 1 |
 | 5 | 28 Dec – 3 Jan 2027 | 2 | New Year. (SFI application deadline 4 Jan, if relevant to you) |
@@ -124,14 +129,14 @@ The dates assume you start on **Monday 30 November 2026**. If you start later, k
 | 8 | 18 – 24 Jan | 2 | Day 56: monthly review 2 |
 | 9 | 25 – 31 Jan | 2 | |
 | 10 | 1 – 7 Feb | 2 | |
-| 11 | 8 – 14 Feb | 2 | **Day 72 (Tue 9 Feb): Medis B1.2 course starts.** Day 77: Phase 2 exit test |
+| 11 | 8 – 14 Feb | 2 | **Day 72 (Tue 9 Feb): Medis B1.2 course starts** (only if Medis has accepted you). Day 77: Phase 2 exit test |
 | 12 | 15 – 21 Feb | 3 | YKI reading + writing. Day 84: monthly review 3 |
 | 13 | 22 – 28 Feb | 3 | YKI listening + speaking (official sample audio) |
 | 14 | 1 – 7 Mar | 3 | Digital test practice. Day 98: **Mock exam 1** |
 | 15 | 8 – 14 Mar | 3 | Day 105: **Mock exam 2** |
 | 16 | 15 – 21 Mar | 3 | **Day 106 (Mon 15 Mar): YKI registration opens — register.** Days 110–111: **Final mock exam**. Day 112: final assessment + monthly review 4 |
 | Bridge | 22 Mar – 16 Apr | — | 4-week maintenance plan (in [week 16](swedish_b1_resources/week_16.md)). **Registration closes 1 Apr 16:00** |
-| Exam | **Sat 17 Apr 2027** | — | YKI Swedish, intermediate level, Åland |
+| Exam | **Sat 17 Apr 2027** | — | YKI Swedish, intermediate level, Åland — **digital test** |
 
 ---
 
@@ -166,6 +171,8 @@ Every day (Days 1–6 of each week):
 | 4. Speaking test | 45 min | Recorded tasks, self-assessed with the criteria grid |
 | 5. Writing test | 30 min | One timed text, assessed with the criteria |
 | 6. Weekly review | 30 min | Score record, mistakes checklist, weakness analysis, next week's priorities |
+
+**Special days.** On the mock-exam days (Days 98, 105, 110, 111) and the intensive days (Days 107–108) the six standard blocks are replaced by a timetable printed in that day's lesson. Those timetables also add up to **exactly 240 minutes of work**. Breaks are never counted in the 240 minutes. (All 112 days were checked: every day totals 240 minutes.)
 
 ---
 
@@ -274,7 +281,7 @@ G = grammar block · R = reading text · L = listening · S = speaking · W = wr
 |---|---|---|---|---|---|---|
 | 8 | Mon 7 Dec | Plural, indefinite (5 groups) ★ | *I mataffären* | Shop dialogue; plural endings heard | Shopping list roleplay | A shopping list + note |
 | 9 | Tue 8 Dec | Plural, definite | *Kylskåpet är tomt* | Recipe on the radio (TTS) | Food you like/dislike | A recipe description |
-| 10 | Wed 9 Dec | Adjective agreement (indefinite) — **register Medis course 10:00** | *Nya vinterkläder* | Weather forecast | Describe clothes and weather | Describe a person |
+| 10 | Wed 9 Dec | Adjective agreement (indefinite) — **Medis YKI-course registration opens 10:00 (B1.1 required — ask Medis first)** | *Nya vinterkläder* | Weather forecast | Describe clothes and weather | Describe a person |
 | 11 | Thu 10 Dec | Definite adjective form (*den stora bilen*) | *Den gamla båten* | Describing objects; lost property | Describe pictures | Lost-and-found notice |
 | 12 | Fri 11 Dec | Possessives + genitive -s | *Vems är jackan?* | At the café | Asking about owners | A short e-mail |
 | 13 | Sat 12 Dec | Numbers, prices, dates; *många/mycket, få/lite* | *Julmarknaden* | Prices and offers announcements | Buying at a market | A note with prices |
@@ -381,7 +388,7 @@ G = grammar block · R = reading text · L = listening · S = speaking · W = wr
 | Day | Date | G | R | L | S | W |
 |---|---|---|---|---|---|---|
 | 71 | Mon 8 Feb | The complete word-order model | *Sjömanshuset* (longer story) | Long story (TTS) | Retell a long story | Rewrite with varied word order |
-| 72 | Tue 9 Feb | Register: formal vs informal — **Medis B1.2 starts** | *Två mejl, samma ärende* | Formal vs informal calls | Switch register | Same message, two registers |
+| 72 | Tue 9 Feb | Register: formal vs informal — Medis B1.2 starts (if accepted) | *Två mejl, samma ärende* | Formal vs informal calls | Switch register | Same message, two registers |
 | 73 | Wed 10 Feb | Reading strategies; text connectors | *Intervju: Ett eget företag* | Radio interview | Interview someone | Interview summary |
 | 74 | Thu 11 Feb | Spoken Swedish: reductions; Åland/Finland-Swedish features | *Hur pratar man på Åland?* | Yle / Ålands Radio | Natural fillers | Informal chat messages |
 | 75 | Fri 12 Feb | Indefinite pronouns: *någon, ingen, varje, alla, själv, varandra* | *Ingen kom på mötet* | A meeting | Organise an event | Meeting summary |
@@ -420,7 +427,7 @@ G = grammar block · R = reading text · L = listening · S = speaking · W = wr
 | 93 | Tue 2 Mar | Listening: news at normal speed; Finland-Swedish voices (Yle) |
 | 94 | Wed 3 Mar | Writing: register and self-assessment with the official criteria |
 | 95 | Thu 4 Mar | Speaking: fluency, fillers, circumlocution (saying it another way) |
-| 96 | Fri 5 Mar | Digital YKI: OPH practice tests in Swedish; typing å ä ö; timing on screen |
+| 96 | Fri 5 Mar | Digital YKI: the four official OPH practice tests in Swedish; typing å ä ö; timing on screen |
 | 97 | Sat 6 Mar | Vocabulary sweep of the nine YKI topic areas |
 | 98 | Sun 7 Mar | **Mock exam 1** (all four subtests) |
 
@@ -440,7 +447,7 @@ G = grammar block · R = reading text · L = listening · S = speaking · W = wr
 
 | Day | Date | Focus |
 |---|---|---|
-| 106 | Mon 15 Mar | Mock 2 analysis; **register for YKI 17 April** |
+| 106 | Mon 15 Mar | Mock 2 analysis; **register for the digital YKI on 17 April** (registration opens 10:00) |
 | 107 | Tue 16 Mar | Intensive: weakest skill 1 |
 | 108 | Wed 17 Mar | Intensive: weakest skill 2 |
 | 109 | Thu 18 Mar | Exam-day strategies; topic sweep: health, home, travel |
@@ -507,7 +514,7 @@ These thresholds are the workbook's own training targets, not official YKI cut s
 - [Mock exam 2](swedish_b1_resources/mock_exam_2.md) — Day 105
 - [Final mock exam](swedish_b1_resources/final_mock_exam.md) — Days 110–111, assessed on Day 112
 
-All mock exams are **original practice material inspired by the YKI task types**. They are not official YKI tests.
+All mock exams are **original practice material inspired by the YKI task types**. They are not official YKI tests. They use the times stated in OPH's official digital practice tests (reading 60 min, writing 60 min, listening 45 min) and a workbook estimate for speaking (25 min). Type the writing tasks, because your real test is digital.
 
 ---
 
@@ -527,7 +534,7 @@ The deadline is fixed (16 weeks), so you never stop the programme. Instead, weak
 
 ## 18. The cast of the stories
 
-The stories follow the same people, so vocabulary returns naturally. All people and businesses are invented.
+The stories follow the same people, so vocabulary returns naturally. All people and businesses are invented. News items, notices, announcements and interviews in the lessons and mock exams are invented too: real places and real organisations (ÅHS, Medis, the Åland government, Röda Korset …) are only the setting — events, rules and figures attributed to them in practice texts are not real information. Texts marked *information text* (e.g. on Åland's autonomy or the education system) give general, checked facts.
 
 - **Nadia** (29) — moved to Mariehamn from abroad last autumn. Studies Swedish, works part-time at a café, wants to do YKI. (She is a learner like you.)
 - **Göran Mattsson** (71) — Nadia's neighbour, a retired sailor. Talks about the old days, boats and the archipelago.

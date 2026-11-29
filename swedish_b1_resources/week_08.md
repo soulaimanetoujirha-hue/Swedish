@@ -105,7 +105,7 @@ The timetable will be published on the town's website in March. Tickets will be 
 
 **1. Pronunciation (10 min):** passive -s is often attached to a consonant cluster: *stängs* ("stängs"), *byggdes* ("bygg-des"), *köps*. Say 15 passive forms clearly.
 
-**2. Transcript — "Lokala nyheter" (invented; listen twice).**
+**2. Transcript — "Lokala nyheter" (invented; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -219,7 +219,7 @@ The police ask everyone who has seen anything suspicious to contact them. The bu
 
 **1. Pronunciation (10 min):** *stulen, stulet, stulna* ('stulen); *uppbruten* (upp'bruten? → stress on *upp*: 'uppbruten). Say 10 participles.
 
-**2. Transcript — "Polisen informerar" (invented; listen twice).**
+**2. Transcript — "Polisen informerar" (invented; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -341,7 +341,7 @@ It is often said that Ålanders are proud of their autonomy — and you see the 
 
 **1. Pronunciation (10 min):** *lagtinget* ('lagtinget), *landskapsregeringen*, *självstyrelse* ('självstyrelse), *demilitariserat* (demilitari'serat).
 
-**2. Transcript — "Guidad tur på Lagtinget" (invented; listen twice).**
+**2. Transcript — "Guidad tur på Lagtinget" (invented; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -465,7 +465,7 @@ To apply you often need a valid passport, a certificate of language skills and i
 
 **1. Pronunciation (10 min):** long official words — split them: *hand-lägg-nings-tid, med-borgar-skap, uppe-hålls-till-stånd, person-be-teck-ning*. Stress on the first part.
 
-**2. Transcript — "Samtal till ett kundcenter" (invented; listen twice).**
+**2. Transcript — "Samtal till ett kundcenter" (invented; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -702,7 +702,7 @@ Questions: 1. Vad handlar förslaget om? 2. Vad ska föräldrarna kunna göra? 3
 
 **1. Pronunciation (10 min):** opinion intonation — stress the key word: *Jag 'tycker att det är 'fel. Jag håller 'inte med.*
 
-**2. Transcript — "Debatt i radion" (invented; listen twice).**
+**2. Transcript — "Debatt i radion" (invented; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 

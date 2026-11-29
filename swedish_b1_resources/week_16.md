@@ -2,6 +2,8 @@
 
 [← Week 15](week_15.md) · [Master program](../SWEDISH_B1_MASTER_PROGRAM.md) · [Final mock exam](final_mock_exam.md) · [Answer key ↓](#answer-key-week-16)
 
+> **Invented content:** all people, companies, news items, notices and announcements in this file are invented for practice. Real place names and real organisations (e.g. ÅHS, Röda Korset, Mariehamns stad, landskapsregeringen) appear only as a realistic setting — the events, rules and figures attributed to them are **not** real information.
+
 **Week objectives:**
 - Register for YKI (17 April 2027).
 - Two intensive days on your two weakest skills.
@@ -21,12 +23,12 @@
 
 ### Block 1 — Register for YKI 🟦 (45 min)
 1. Go to https://yki.opintopolku.fi/yki/ilmoittautuminen (switch the language to Swedish or English).
-2. Choose: **language Swedish, level intermediate (*mellannivå / keskitaso*)**, test day **17 April 2027**, test centre in **Åland** (Mariehamn). Check whether it is a **digital** or paper test.
-3. Registration period (Medis): **15 March – 1 April 2027, 16:00**. Places can be limited — register early.
-4. Have ready: your personal details, e-mail, payment method. Check the fee in the system.
-5. If you need **special arrangements** (e.g. dyslexia, hearing impairment), apply according to OPH's instructions when registering.
+2. Choose: **language Swedish, level intermediate (*mellannivå / keskitaso*)**, test day **17 April 2027**, test centre in **Åland** (Mariehamn). OPH lists this test as a **digital test** — check that the registration page shows the same.
+3. Registration period: **15 March (opens 10:00, OPH) – 1 April 2027, 16:00 (Medis)**. Places can be limited — register early; if the test is full, join the waiting list.
+4. Log in with **Suomi.fi e-identification** (or with your e-mail). Have ready: your personal details and a personal e-mail address. You receive a **payment link** by e-mail (valid 1–3 days): pay the fee (**190 €** for the intermediate level, checked 29 Nov 2026) by online bank or credit card **before the due date**, otherwise you lose the place. Registration is binding (no change of date, place or level).
+5. If you need **special arrangements** (e.g. dyslexia, hearing impairment — also the only way to take the Swedish test on paper), send the OPH application form and an expert statement to JYU during the registration period: https://www.oph.fi/en/education-and-qualifications/registering-yki-test#anchor-do-you-need-special-arrangements
 6. Save the confirmation e-mail (from noreply@opintopolku.fi). It contains the link to see or cancel your registration.
-7. In Swedish, write down: *datum, tid (kommer senare från testanordnaren), plats, digitalt/papper, vad jag ska ta med (giltigt pass/id-kort/uppehållstillståndskort).*
+7. In Swedish, write down: *datum, tid (kommer senare från testanordnaren), plats, digitalt prov på dator, vad jag ska ta med (giltigt pass/id-kort/uppehållstillståndskort).*
 
 ### Block 2 — Mock 2 vs Mock 1 (45 min)
 
@@ -60,7 +62,18 @@ Normal active practice: 1 *Berätta*, 1 *Samtal* (Day 88), 3 *Situationer*, 1 *�
 **Objectives:** 2 extra hours on your weakest skill, using the menu below; keep the other skills active (1 short block each).
 **Review:** D-1 = Day 106; D-3 = Day 104; D-7 = Day 100; D-14 = Day 93.
 
-**Today's structure (240 min):** Weakest skill 135 min (three 45-min sessions from the menu) · other three skills 25 min each (30 min for revision is included in those).
+**Today's structure — exactly 240 minutes:**
+
+| Block | Minutes | Activity |
+|---|---|---|
+| Weakest skill — session A | 45 | from the menu below |
+| Weakest skill — session B | 45 | from the menu below |
+| Weakest skill — session C | 45 | from the menu below |
+| Other skill 1 | 25 | see "Other three skills" below |
+| Other skill 2 | 25 | |
+| Other skill 3 | 25 | |
+| Revision | 30 | cards D-1 = Day 106, D-3 = Day 104, D-7 = Day 100, D-14 = Day 93 + error log |
+| **Total** | **240** | |
 
 ### Menu — READING 🟨
 - **Session R-A:** reading set below (Text 1–3), 30 min + 15 min analysis.
@@ -112,15 +125,30 @@ Tasks: (1) *Meddelande:* invite your class to a goodbye picnic. (2) *Insändare:
 </details>
 
 ### Other three skills (25 min each)
-Pick one short activity per skill: one Klartext item (listening) · one 8 Sidor/Yle article (reading) · one 60-word message (writing) · 3 *Situationer* (speaking). Plus the review cards (D-1, D-3, D-7, D-14).
+For each of the three skills that are **not** today's focus, do the matching 25-minute activity:
+- **Listening:** one Klartext or Ålands Radio item, heard twice; 3 questions written before the second listening; answer them (25 min).
+- **Reading:** one 8 Sidor or Svenska Yle article; 5 W-questions (*vem, vad, var, när, varför*) + 5 new words on cards (25 min).
+- **Writing:** one typed 60–80-word message from the writing menu, with the 3-minute editing routine (25 min).
+- **Speaking:** 3 *Situationer* (draw slips) + 1 *Berätta* (1 + 1½ min), recorded (25 min).
 
 ---
 
 <a id="day-108"></a>
 ## Day 108 — Intensive day: weakest skill 2
 
-Same structure as Day 107: 135 minutes on your **second weakest** skill, choosing the menu sessions you did **not** do yesterday (from the Day 107 menus), and 25 minutes for each of the other three skills.
-**Review:** D-1 = Day 107; D-3 = Day 105; D-7 = Day 101; D-14 = Day 94.
+Same 240-minute structure as [Day 107](#day-107): **3 × 45 min** on your **second weakest** skill (menu sessions you did **not** do yesterday — the "Påsk på Åland" material below can replace one session), **3 × 25 min** for the other three skills, and **30 min** revision.
+**Review (in the 30-min revision block):** D-1 = Day 107; D-3 = Day 105; D-7 = Day 101; D-14 = Day 94.
+
+| Block | Minutes | Activity |
+|---|---|---|
+| Second-weakest skill — session A | 45 | menu session not done on Day 107 |
+| Second-weakest skill — session B | 45 | menu session not done on Day 107 |
+| Second-weakest skill — session C | 45 | menu session, or the "Påsk på Åland" material below |
+| Other skill 1 | 25 | as in "Other three skills" (Day 107) |
+| Other skill 2 | 25 | |
+| Other skill 3 | 25 | |
+| Revision | 30 | cards (D-1, D-3, D-7, D-14) + error log |
+| **Total** | **240** | |
 
 **Extra material for any skill 🟨 — "Påsk på Åland" (B1 text, can be used for reading, listening (read aloud), speaking (retell) and writing (reply))**
 > Påsken är en av de stora högtiderna på Åland, även om den inte firas lika stort som julen och midsommar. Många familjer äter ägg, lax och lammstek, och barnen får godis i stora papperspåskägg. På påskafton klär en del barn ut sig till påskkärringar och går runt till grannarna — en tradition som är vanligare i Sverige, medan barn i andra delar av Finland ofta går runt på palmsöndagen med dekorerade videkvistar. På Åland ser man båda traditionerna.
@@ -139,12 +167,13 @@ Questions: 1. Vad äter man ofta på påsken? 2. Vad gör en del barn på påska
 Write (in Swedish) your personal exam-day plan, using the official rules ([YKI guide §1.5, §6](yki_guide.md)):
 - **The day before:** pack ID (passport/ID card/residence permit card — *not* a driving licence), snacks, water; check address and start time (from the test centre's message); no new studying in the evening — only reading your phrase-bank cards for 20 minutes; sleep.
 - **Morning:** breakfast; arrive early; phone and watch will be collected — you will not see the time, so practise estimating time.
-- **During reading/writing:** read instructions; answer all questions; write in Swedish; plan → write → check.
-- **During listening:** use reading time; numbers in digits; never leave blanks.
-- **During speaking:** normal voice; start at the signal; talk the whole time; follow the brackets.
+- **At the computer:** set text size/contrast at the start if needed, then leave it; no own computer needed.
+- **During reading (60 min) / writing (60 min, 3 tasks):** read instructions; answer all questions; write in Swedish; reach each task's minimum word count; plan → type → check (å ä ö!). Answers are saved automatically when the time runs out.
+- **During listening (45 min):** use the reading time; each task is heard twice and cannot be replayed; numbers in digits; never leave blanks.
+- **During speaking:** normal voice; start at the signal; talk the whole time; follow the brackets; each task only once — at the *Ping!* click the arrow once; no going back.
 - **Breaks:** eat, drink, don't discuss answers (talking to other participants during the test is not allowed).
 
-**Without a watch:** practise today — estimate 15, 25 and 55 minutes while writing; how close were you?
+**Without a watch:** practise today — estimate 15, 25 and 60 minutes while writing; how close were you?
 
 ### Block 2 — Topic sweep: health, home, travel (45 min)
 For each topic: 20 key words from the [vocabulary reference](vocabulary_reference.md) + 5 collocations + 3 typical exam situations (e.g. health: booking, symptoms, pharmacy; home: fault report, neighbours, renting; travel: delays, tickets, hotel complaint).
@@ -166,17 +195,40 @@ Read the instructions of the [Final mock exam](final_mock_exam.md). Prepare ever
 <a id="day-110"></a>
 ## Day 110 — Final mock exam, part 1: reading + writing
 
-➡ **[Final mock exam — Part 1](final_mock_exam.md#part-1--reading-and-writing)**: Reading (60 min) → break (15 min) → Writing (55 min).
-After a 60-minute lunch break: correct the **reading** part with the key (30 min). Do **not** correct the writing yet — do it on Day 112 with fresh eyes.
-Remaining time: light review only (cards, 30 min), an easy walk, early night.
+➡ **[Final mock exam — Part 1](final_mock_exam.md#part-1--reading-and-writing)** under exam conditions, then light, useful practice. Do **not** correct the writing yet — you assess it on Day 112 with fresh eyes.
+
+| Block | Minutes | Activity |
+|---|---|---|
+| Warm-up | 15 | Phrase-bank cards (10) + typing warm-up with å ä ö (5) |
+| Reading (exam) | 60 | Final mock, Läsförståelse |
+| *break 15 min* | — | |
+| Writing (exam) | 60 | Final mock, Skriftlig framställning (typed, 3 tasks) |
+| *lunch break* | — | |
+| Reading correction | 30 | Score with the key; for each wrong answer write why the right option is right |
+| Listening practice | 45 | Normal-speed listening to prepare for tomorrow: one Yle Nyheter and one Ålands Radio item (twice each, notes in Swedish), then one official sample you scored lowest on earlier |
+| Revision | 30 | Exam deck cards (Box 1–2) + your top-3 error rules |
+| **Total** | **240** | |
 
 ---
 
 <a id="day-111"></a>
 ## Day 111 — Final mock exam, part 2: listening + speaking
 
-➡ **[Final mock exam — Part 2](final_mock_exam.md#part-2--listening-and-speaking)**: Listening (≈ 40 min, helper reads the transcripts twice + official audio) → break → Speaking (≈ 25 min, recorded in one file).
-Afternoon: correct the listening part with the key (30 min). Don't listen to the speaking recording yet.
+➡ **[Final mock exam — Part 2](final_mock_exam.md#part-2--listening-and-speaking)** under exam conditions. Don't listen to the speaking recording yet — you assess it on Day 112.
+
+| Block | Minutes | Activity |
+|---|---|---|
+| Warm-up | 15 | Shadow one 2-minute Klartext item (no new material) |
+| Listening (exam) | 45 | Final mock, Hörförståelse (helper reads transcripts twice + official audio) |
+| *break 15 min* | — | |
+| Speaking (exam) | 25 | Final mock, Muntlig framställning, recorded in one file |
+| *lunch break* | — | |
+| Listening correction | 30 | Score with the key; mark error types (V, D, T, Q, O, TI — see Day 99) |
+| Reading | 45 | Reading for pleasure and vocabulary: one longer Svenska Yle article + one 8 Sidor article; 10 new words on cards with a sentence each |
+| Writing | 30 | One typed 15-minute *meddelande* (new topic: invite a friend to celebrate the end of your course) + 15 min editing routine (Day 83) |
+| Speaking | 20 | 6 *Situationer* on the functions you find hardest (apologise, complain, decline politely …) |
+| Revision | 30 | Exam deck cards + error log |
+| **Total** | **240** | |
 
 ---
 
@@ -231,9 +283,15 @@ The workbook ends today; the exam is in 4 weeks. Keep **2–3 hours per day** wi
 <a id="answer-key-week-16"></a>
 # Answer key — Week 16
 
+### Day 106 — model message (🟨)
+*Hej Mai! Nu har jag anmält mig till YKI-provet! Det är lördagen den 17 april här i Mariehamn, och provet görs på dator. Man anmäler sig på yki.opintopolku.fi mellan den 15 mars och den 1 april, och sedan får man en betalningslänk i mejlet — glöm inte att betala i tid! Jag förbereder mig genom att göra övningsprov och spela in mig själv när jag pratar. Ska vi träna tillsammans på tisdagar? Vi kan öva på muntliga uppgifter och läsa varandras texter. Kram, Nadia*
+
 ### Day 107
 **R4:** 1 fel (22–26 mars) 2 fel 3 rätt 4 B 5 B 6 Recept på vissa starka läkemedel. 7 Han tackar Mai för att hon tog hand om Kapten; han bjuder in henne på söndag. 8 Köra bil; gå i trappor ensam de första två veckorna. 9 Nadia. 10 Han kan inte stå och koka kaffe själv (kryckor) — a friendly joke.
 **L4:** 1 Vägen har problem med tjäle. 2 Hemma hos Johan i Jomala kl. 17. 3 Något att sitta på. 4 Solpaneler på privata hus. 5 Högst 30 % av kostnaden. 6 Från den 1 april. 7 Pengarna räcker till ungefär 200 hushåll. 8 Tvåan. 9 Från andra sidan gatan. 10 Var tjugonde minut.
 
 ### Day 108
 1 Ägg, lax och lammstek (och godis för barnen). 2 De klär ut sig till påskkärringar och går runt till grannarna. 3 Att barn går runt på palmsöndagen med dekorerade videkvistar. 4 Början på båtsäsongen (man öppnar sommarstugan). 5 Påsken betyder våren för honom; även om det är kallt är ljuset tillbaka.
+
+### Day 109 — model formal text (🟨)
+*Till Hotell Havsutsikt, receptionen. Ärende: Kvarglömd jacka. Hej! Jag bodde på ert hotell i rum 214 natten mellan den 12 och 13 mars. När jag kom hem märkte jag att jag hade glömt min jacka i garderoben. Det är en lång, svart vinterjacka i storlek M med en grå halsduk i fickan. Jag undrar om ni har hittat den. I så fall skulle jag vara tacksam om ni kunde skicka den till min adress mot postförskott, eller förvara den tills jag hämtar den nästa vecka. Med vänliga hälsningar, Nadia Haddad, Ålandsvägen 5 B 12, 22100 Mariehamn, tfn 040 123 4567*

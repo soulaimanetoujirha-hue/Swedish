@@ -2,14 +2,16 @@
 
 [← Week 14](week_14.md) · [Master program](../SWEDISH_B1_MASTER_PROGRAM.md) · [YKI guide](yki_guide.md) · [Answer key ↓](#answer-key--mock-exam-1)
 
-> 🟨 **This is original workbook practice material inspired by the YKI intermediate-level task types** (multiple choice, true/false and open questions; three writing tasks; *Berätta, Samtal, Situationer* and an opinion task). It is **not** an official YKI test. Timings and points are training choices, not official rules. Official samples: [YKI guide §2](yki_guide.md).
+> **Invented content:** all people, companies, news items, notices and announcements in this file are invented for practice. Real place names and real organisations (e.g. ÅHS, Röda Korset, Mariehamns stad, landskapsregeringen) appear only as a realistic setting — the events, rules and figures attributed to them are **not** real information.
+
+> 🟨 **This is original workbook practice material inspired by the YKI intermediate-level task types** (multiple choice, true/false and open questions; three writing tasks; *Berätta, Samtal, Situationer* and an opinion task). It is **not** an official YKI test. The number of items and the points are training choices; the reading, writing and listening times follow OPH's official digital practice tests. Official samples: [YKI guide §2](yki_guide.md).
 
 ## Instructions
 - No dictionary, phone, notes or watch (ask a helper to keep time, or use a timer you cannot see).
 - Answer **every** question. Open answers **in Swedish**.
 - **Listening:** a helper (or a Swedish TTS voice) reads each transcript **twice** at normal speed. You must **not** see the transcripts. Answer times are given.
 - **Speaking:** record everything in one file. The helper reads the partner's lines in Part 2.
-- **Order and timing:** Reading 60 min → break 15 → Writing 55 min → break 30 → Listening ≈ 40 min → break 15 → Speaking ≈ 25 min.
+- **Order and timing:** Reading 60 min → break 15 → Writing 60 min → break 30 → Listening 45 min → break 15 → Speaking 25 min. Reading, writing and listening times are the times stated in OPH's official digital practice tests; the speaking time is a workbook estimate (OPH does not state it). Type the writing tasks on a computer with spell-check off, because the real Swedish test in 2027 is digital.
 
 ---
 
@@ -65,7 +67,7 @@
 
 ---
 
-## 2. Skriftlig framställning — Writing (55 min, 3 tasks)
+## 2. Skriftlig framställning — Writing (60 min, 3 tasks)
 
 Write in Swedish. Use the editing routine (Day 83) at the end of each task.
 
@@ -73,11 +75,11 @@ Write in Swedish. Use the editing routine (Day 83) at the end of each task.
 
 **Task 2 — Opinion (*insändare*) (≈ 25 min, 130–160 words).** *Välj ett tema och skriv dina åsikter till insändarspalten i en tidning. Berätta: Vad skriver du om? Vad är din åsikt? Varför? Motivera din åsikt på åtminstone tre olika sätt.* 1. *Alla skolor borde ha gratis frukost.* 2. *Turismen på Åland har blivit för stor.*
 
-**Task 3 — Formal message (≈ 15 min, 90–120 words).** *Du har beställt en hylla från en webbutik. Paketet kom en vecka för sent, och det saknas skruvar. Du har mejlat två gånger men inte fått svar. Skriv en reklamation. Berätta • vad du har beställt och när • vilka problem det finns • vad du har gjort hittills • vad du vill att företaget gör • dina kontaktuppgifter.*
+**Task 3 — Formal message (≈ 20 min, 90–120 words).** *Du har beställt en hylla från en webbutik. Paketet kom en vecka för sent, och det saknas skruvar. Du har mejlat två gånger men inte fått svar. Skriv en reklamation. Berätta • vad du har beställt och när • vilka problem det finns • vad du har gjort hittills • vad du vill att företaget gör • dina kontaktuppgifter.*
 
 ---
 
-## 3. Hörförståelse — Listening (≈ 40 min, 20 points)
+## 3. Hörförståelse — Listening (45 min, 20 points)
 
 The helper reads each recording **twice**. Before each recording you have 30 seconds to read the questions.
 
@@ -141,7 +143,7 @@ Heard once whole, then in two parts.
 
 ---
 
-## 4. Muntlig framställning — Speaking (≈ 25 min)
+## 4. Muntlig framställning — Speaking (25 min)
 
 Record without stopping. Your helper reads instructions and partner lines and keeps the time.
 

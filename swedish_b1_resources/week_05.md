@@ -59,7 +59,7 @@
 - *då* is an adverb (then) in main clauses: *Då gick vi hem.*
 
 **Common mistakes**
-1. ✗ *Jag stannar hemma eftersom är jag sjuk.* → ✓ *eftersom jag är sjuk*. 2. ✗ *Jag vet inte när kommer han.* → ✓ *när han kommer*. 3. Using *för* to start a sentence: ✗ *För jag är sjuk, stannar jag hemma.* → ✓ *Eftersom jag är sjuk, …* 4. ✗ *om* for "when" in past: *Om jag var liten …* → ✓ *När jag var liten …*
+1. ✗ *Jag stannar hemma eftersom är jag sjuk.* → ✓ *eftersom jag är sjuk*. 2. ✗ *Jag vet inte när kommer han.* → ✓ *när han kommer*. 3. Putting a *för*-reason before the main clause: ✗ *För jag är sjuk, stannar jag hemma.* → ✓ *Eftersom jag är sjuk, stannar jag hemma.* (*för* is a coordinating conjunction: it follows the statement it explains — see Day 25.) 4. ✗ *om* for "when" in past: *Om jag var liten …* → ✓ *När jag var liten …*
 
 **Exercise A — underline the subordinate clause and circle the subjunction.**
 1. Jag tror att Elin kommer i kväll. 2. När jag kom hem, var det mörkt. 3. Ta med mössa ifall det blir kallt. 4. Han lyssnar på radio medan han lagar mat. 5. Vi väntar tills bussen kommer.
@@ -122,7 +122,7 @@ When she has finished writing, she puts the note up on the fridge so that she se
 
 **1. Pronunciation (10 min):** subjunctions are unstressed and quick: *att* ("å"/"att"), *om* ("omm"), *eftersom* ('eftersom). Shadow: *Jag tror att det blir bra. Ring om du kan. Vi stannar eftersom det regnar.*
 
-**2. Transcript — "Nyårslöften" (radio vox pop; listen twice).**
+**2. Transcript — "Nyårslöften" (radio vox pop; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -252,7 +252,7 @@ Patrik looks surprised. "Oh, sorry! I didn't know it could be heard so much. I w
 
 **1. Pronunciation (10 min):** in subordinate clauses, *inte* is unstressed and comes quickly before the verb: *att han inte 'kommer*, *om du inte 'vill*. Shadow 6 sentences.
 
-**2. Transcript — "I tvättstugan" (in the shared laundry room; listen twice).**
+**2. Transcript — "I tvättstugan" (in the shared laundry room; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -374,7 +374,7 @@ Before they go home, Mai treats them to pizza. "Thanks for the help. Without you
 
 **1. Pronunciation (10 min):** a fronted subordinate clause has a small pause and a rising melody before the comma: *När jag kom 'hem ↗ | åt jag 'middag ↘.* Shadow 5 such sentences.
 
-**2. Transcript — "Flyttfirman" (phone call to an invented company; listen twice).**
+**2. Transcript — "Flyttfirman" (phone call to an invented company; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -500,7 +500,7 @@ Nadia reads the contract carefully. It says that you must pay a deposit of two m
 
 **1. Pronunciation (10 min):** in indirect questions the voice **falls** at the end: *Vet du var stationen 'ligger ↘?* Shadow: 6 indirect questions.
 
-**2. Transcript — "Samtal till hyresvärden" (listen twice).**
+**2. Transcript — "Samtal till hyresvärden" (listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -620,7 +620,7 @@ Göran hasn't been to the cottage for two years, because his knees are bad. "I n
 
 **1. Pronunciation (10 min):** *som* is short and unstressed ("såm"). Shadow: *Mannen som bor där. Huset som vi köpte. Platsen där jag föddes.*
 
-**2. Transcript — "Bostadsannonser i radion" (three ads; invented; listen twice).**
+**2. Transcript — "Bostadsannonser i radion" (three ads; invented; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -734,7 +734,7 @@ At half past three the radiator is warm again. "There was air in the radiator," 
 
 **1. Pronunciation (10 min):** polite intonation — softer and a little higher: *Skulle du kunna …? Ursäkta att jag stör …* Shadow politely vs rudely; hear the difference.
 
-**2. Transcript — "Felanmälan per telefon" (listen twice).**
+**2. Transcript — "Felanmälan per telefon" (listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 

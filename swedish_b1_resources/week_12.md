@@ -2,6 +2,8 @@
 
 [← Week 11](week_11.md) · [Master program](../SWEDISH_B1_MASTER_PROGRAM.md) · [Week 13 →](week_13.md) · [YKI guide](yki_guide.md) · [Answer key ↓](#answer-key-week-12)
 
+> **Invented content:** all people, companies, news items, notices and announcements in this file are invented for practice. Real place names and real organisations (e.g. ÅHS, Röda Korset, Mariehamns stad, landskapsregeringen) appear only as a realistic setting — the events, rules and figures attributed to them are **not** real information.
+
 **Week objectives (measured on Day 84):**
 - Reading: ≥ 65 % on timed practice sets with all three official question types (multiple choice, true/false, open questions).
 - Writing: the three task types (informal message, *insändare*, formal letter) each reach ≥ 8/12 on the criteria grid.
@@ -141,7 +143,7 @@ Multiple choice: 1. Varför är lunchrummet stängt? A) Det städas. B) Personal
 **Open questions (answer in Swedish):** 6. Varför kom idén från skärgårdsborna? 7. Vad är problemet för många äldre? 8. Vad skulle apoteket sälja först? 9. Hur skulle man kunna få receptbelagd medicin? 10. Vad är fortfarande oklart?
 
 **Text 3 — Advertisement**
-> **Hemhjälp Ab** (invented) — Vi hjälper dig med städning, fönsterputs och trädgårdsarbete. Våra tjänster passar både dig som har ett aktivt liv och lite tid, och dig som behöver extra stöd i vardagen. Pris: 38 € per timme, minimum två timmar. Du kan få skatteavdrag för hushållsavdrag — fråga oss! Boka senast tre dagar i förväg. Avbokning senare än 24 timmar före besöket debiteras med 50 %.
+> **Hemhjälp Ab** (invented) — Vi hjälper dig med städning, fönsterputs och trädgårdsarbete. Våra tjänster passar både dig som har ett aktivt liv och lite tid, och dig som behöver extra stöd i vardagen. Pris: 38 € per timme, minimum två timmar. Du kan få hushållsavdrag i beskattningen — fråga oss! Boka senast tre dagar i förväg. Avbokning senare än 24 timmar före besöket debiteras med 50 %.
 
 **Rätt/fel:** 11. Företaget hjälper bara äldre. 12. Det kostar minst 76 € per besök. 13. Man kan boka samma dag. 14. Om man avbokar 12 timmar innan, betalar man halva priset.
 **Open:** 15. Vilka tre tjänster erbjuder företaget?
@@ -209,7 +211,7 @@ Two messages, **15 minutes each**, then 15 minutes to check with the model answe
 2. *Du kan inte komma på din väns födelsedagsfest. Skriv ett meddelande. Berätta • att du inte kan komma • varför • vad du har köpt eller tänker ge i present • och föreslå något annat ni kan göra tillsammans.*
 
 ### Block 3 — Listening (45 min)
-1. **Transcript 🟨 — a voicemail that you must answer in writing (listen twice).**
+1. **Transcript 🟨 — a voicemail that you must answer in writing (listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -222,7 +224,7 @@ Note-taking: what, where, when, transport, what you should do (2 things), deadli
 3. **Dictation (5 min):** reader reads the first 3 sentences of the transcript; write them down exactly.
 
 ### Block 4 — Speaking (45 min)
-1. 🟦 **Official *Situationer* sample again** (voicemail: you are late): https://ykitesti.solki.jyu.fi/wp-content/uploads/2016/06/KT_PUH_TILANTEITA.mp3 — record 3 different versions (different reasons).
+1. (15 min) 🟦 **Official *Situationer* sample again** (voicemail: you are late): https://ykitesti.solki.jyu.fi/wp-content/uploads/2016/06/KT_PUH_TILANTEITA.mp3 — record 3 different versions (different reasons).
 2. **Voicemail replies (20 min):** reply orally (20–30 s) to Johan's message: accept, say what you'll bring, ask one question.
 3. **Invite (10 min):** invite a friend to the event you found in Block 3 (1 minute, like a voicemail).
 
@@ -273,7 +275,7 @@ Note-taking: what, where, when, transport, what you should do (2 things), deadli
 **Insändare checklist:** ☐ title ☐ opinion in the first 2 sentences ☐ 3 different justifications ☐ connectors with correct V2 ☐ a counter-argument ☐ conclusion ☐ neutral-formal language (no *typ, ba*) ☐ 140+ words ☐ verb forms ☐ BIFF after *att* ☐ adjective endings
 
 ### Block 3 — Listening (45 min)
-1. **Transcript 🟨 — a radio opinion (listen twice; note the 3 arguments).**
+1. **Transcript 🟨 — a radio opinion (listen twice; note the 3 arguments) (20 min).**
 
 <details><summary>Transcript</summary>
 
@@ -332,7 +334,7 @@ Two letters, 20 minutes each + 5 minutes checking:
 2. **Förfrågan:** *Du vill gå en kurs i datorkunskap på ett vuxeninstitut. Skriv ett mejl. Berätta • vem du är • vilken kurs du är intresserad av och varför • fråga om tre saker (t.ex. tid, pris, nivå) • hur man når dig.*
 
 ### Block 3 — Listening (45 min)
-1. **Transcript 🟨 — telephone complaint (listen twice; take notes for a written reklamation).**
+1. **Transcript 🟨 — telephone complaint (listen twice; take notes for a written reklamation) (20 min).**
 
 <details><summary>Transcript</summary>
 
@@ -428,9 +430,9 @@ Then write a new 100-word text (*Mitt liv just nu*) and apply the routine.
 <a id="day-84"></a>
 ## Day 84 — Week 12 assessment + monthly cumulative review 3
 
-🟨 Workbook practice test. Practice timing (not official): reading 60 min, writing 1 task 25 min.
+🟨 Workbook practice test. Timing: reading 60 min (the same time as the official digital reading test); one writing task 25 min (a workbook choice — the official test gives 60 min for three tasks).
 
-### Block 1 + Block 2 — Full reading set (60 min) + checking (30 min)
+### Block 1 + Block 2 — Full reading set (90 min: 60 min timed reading + 30 min checking and error analysis)
 
 **Text 1 — Notice (multiple choice, 3)**
 > **Ändrade turer under påsken**

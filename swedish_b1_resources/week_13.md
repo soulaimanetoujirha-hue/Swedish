@@ -2,13 +2,15 @@
 
 [← Week 12](week_12.md) · [Master program](../SWEDISH_B1_MASTER_PROGRAM.md) · [Week 14 →](week_14.md) · [YKI guide](yki_guide.md) · [Answer key ↓](#answer-key-week-13)
 
+> **Invented content:** all people, companies, news items, notices and announcements in this file are invented for practice. Real place names and real organisations (e.g. ÅHS, Röda Korset, Mariehamns stad, landskapsregeringen) appear only as a realistic setting — the events, rules and figures attributed to them are **not** real information.
+
 **Week objectives (measured on Day 91):**
 - Listening: ≥ 65 % on announcements, dialogues and interviews heard twice, with all three question types.
 - Speaking: all four speaking task types (*Berätta, Samtal, Situationer, Åsikt*) within the time limits; level-3 checklist met in at least 3 of 4 tasks.
 
 🟦 = official sample · 🟨 = workbook practice.
 
-**Speaking studio conditions at home:** YKI speaking is recorded in a language studio; you speak to a microphone, not a person. Practise exactly like that: headphones, phone recorder, timer. **Never stop talking** before the time ends — silence cannot be assessed.
+**Speaking test conditions at home:** in the digital YKI you speak to the computer's microphone, not to a person, and each task can be answered only once. Practise exactly like that: headphones, phone recorder, timer. **Never stop talking** before the time ends — silence cannot be assessed.
 
 **For the scripted *Samtal* practice:** your partner's lines are in a transcript. Ask a helper (or a TTS voice) to read each line, then **pause** for your answer time. Do not read the transcript yourself during the task.
 
@@ -160,7 +162,7 @@ Strict timing; record all. 1 min notes → 1½ min speaking.
 6. *Berätta om en plats på Åland som du tycker om.* (Var? Hur ser den ut? Vad gör du där? Varför?)
 
 ### Block 3 — Listening (45 min)
-1. 🟦 Listen to the official *Berätta* audio again: https://ykitesti.solki.jyu.fi/wp-content/uploads/2016/06/KT_PUH_KERTOMINEN-sve.mp3 — get used to the voice and the signal.
+1. (15 min) 🟦 Listen to the official *Berätta* audio again: https://ykitesti.solki.jyu.fi/wp-content/uploads/2016/06/KT_PUH_KERTOMINEN-sve.mp3 — get used to the voice and the signal.
 2. **Self-listening (30 min):** listen to your 6 recordings. For each, tick: ☐ spoke 80–90 s ☐ intro + ending ☐ ≥ 4 connectors ☐ answered ≥ 3 guiding questions ☐ no pause > 5 s ☐ verbs mostly right. Write the score /6 for each.
 
 ### Block 4 — Speaking (45 min) — round 2
@@ -450,6 +452,13 @@ Fill in the [progress tracker](progress_tracker.md): listening ___/15 + ___/10, 
 **Note-taking dialogue:** simhallen stänger i sommar (renovering) → öppnar september; tillfällig bassäng vid skolan, vardagar 9–16.
 **Reading:** 1 1987 (som sommarvikarie). 2 Förut läste han nyheter från papper och spelade skivor; i dag är allt digitalt och lyssnarna skickar meddelanden direkt. 3 Direktsändningarna (midsommar, fotboll) och samtalen med lyssnare. 4 En storm slog ut elen på halva Åland; de sände nyheter hela natten. 5 Fiska, laga båten, lyssna på radio.
 **Interview:** 1 Får och höns. 2 Jobbade på bank i tio år. 3 Hon mådde inte bra av att sitta inne. 4 Hon tog över mormors gård för fem år sedan. 5 Gårdsbutiken (ägg, ull, lammkött). 6 rätt 7 fel 8 fel (deltid) 9 fel
+
+### Day 88 — model replies (🟨 one possible version; yours can be different)
+**Samtal A (tandläkare):** 1 *Hej, jag heter Nadia Haddad. Jag ringer för att jag har fått ont i en tand och skulle vilja boka en tid.* 2 *Sedan i söndags. Det gör ont när jag dricker något kallt, och i natt kunde jag knappt sova.* 3 *Tyvärr passar det inte, eftersom jag jobbar på torsdagar och inte kan ta ledigt. Har ni någon tid tidigare?* 4 *Ja, det går bra, det viktigaste är att det blir snart. Vad ska jag ta med mig?* 5 *Okej, tack så mycket för hjälpen. Hej då!*
+**Samtal C (reklamation):** 1 *Hej, jag heter Tomás Pérez. Jag köpte en kaffebryggare hos er för två veckor sedan.* 2 *Problemet är att den läcker vatten på bänken, och dessutom blir kaffet inte varmt. Det har hänt varje dag sedan i måndags.* 3 *Ja, absolut. Jag har läst bruksanvisningen och gjort precis som det står.* 4 *Tre veckor är alldeles för länge. Jag vill hellre ha en ny bryggare direkt, eller pengarna tillbaka.* 5 *Det går bra att ringa i morgon förmiddag, före klockan tolv. Tack, hej då!*
+
+### Day 89 — sample answers for the 15 situations (≈ 20 s each; 🟨)
+1 *Hej, det är jag. Förlåt, men din cykel fick punktering när jag cyklade hem. Jag lagar den i morgon, så får du tillbaka den på lördag.* 2 *Grattis till lillan! Vad roligt! Hur mår ni? Säg till om ni behöver hjälp med något.* 3 *Ursäkta, men jag beställde fisk, inte kyckling. Skulle du kunna byta?* 4 *Tyvärr kan jag inte i kväll, jag har redan lovat att hämta mitt barn. Men i morgon kan jag stanna en timme längre.* 5 *Förlåt, jag glömde din födelsedag i går! Grattis i efterskott — jag bjuder på lunch i dag.* 6 *Ursäkta, du sitter på min väska. Kan jag få ta den?* 7 *Gå rakt fram den här gatan, och ta till höger vid kyrkan. Hamnen ligger efter ungefär tio minuter.* 8 *Hej! Skulle jag kunna låna din stege på lördag? Jag ska byta en lampa i taket. Jag lämnar tillbaka den samma dag.* 9 *Åh nej, vad tråkigt att höra. Hur känner du dig? Vill du att jag hjälper dig att leta efter nya jobb?* 10 *Hej, jag ringer om min son. Han har haft hög feber sedan i natt, nästan 40 grader. Vad ska jag göra — kan vi få en tid i dag?* 11 *Tack så mycket, vad snällt av dig att tänka på mig!* 12 *Hej alla! Jag har min avskedsfest på fredag klockan fyra i personalrummet. Välkomna — det blir tårta!* 13 *Det luktar rök i trapphuset! Har någon tänt något? Jag ringer 112 om det inte slutar.* 14 *Förlåt, jag såg inte skylten. Jag skulle bara lämna ett paket, det tog två minuter. Kan jag flytta bilen nu?* 15 *Hej Anna, det är Nadia. Jag är tyvärr sjuk och kan inte komma på provet i morgon. Kan jag göra det en annan dag? Ring mig gärna.*
 
 ### Day 90
 **Debate:** 1 Slipper resa en timme; kan koncentrera sig bättre. 2 Saknar kollegorna (lär sig av samtal); många har inte bra plats hemma. 3 Man kan ha möten på video. 4 Att man ska kunna välja, t.ex. två dagar hemma och tre på kontoret.

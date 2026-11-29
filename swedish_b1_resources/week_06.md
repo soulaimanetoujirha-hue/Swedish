@@ -100,7 +100,7 @@ After ten minutes Anna asks: "What have you learned about each other?" "I've lea
 
 **1. Pronunciation (10 min):** *-tt* supines are short and sharp: *bott, gått, sett, fått, stått*. *-it* is unstressed: *'skrivit, 'kommit, 'varit*. Say all 20 supines from Exercise A.
 
-**2. Transcript — "Intervju med en ny ålänning" (radio; listen twice).**
+**2. Transcript — "Intervju med en ny ålänning" (radio; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -154,7 +154,7 @@ Questions: 1. Hur länge har Olga bott på Åland? 2. Vad gjorde hon det första
 | questions with **när** (when): *När kom du hit?* | questions with **hur länge** about now: *Hur länge har du varit här?* |
 
 The rules are very similar to English *I bought / I have bought*. The **main differences for English speakers**:
-- English often uses the present for "since/for" in other languages' interference; Swedish uses the **perfect**, like correct English: *Jag har väntat i en timme* (I have been waiting for an hour — Swedish has no continuous form).
+- For something that started in the past and still continues, Swedish uses the **perfect**, like English — never the present: ✓ *Jag har väntat i en timme* (I have been waiting for an hour — Swedish has no continuous form), ✗ *Jag väntar i en timme*.
 - Swedish uses the perfect for future completion in subordinate clauses: *När du **har ätit**, kan vi gå.* (When you have eaten / When you've finished eating …)
 - A story often **starts** with the perfect and continues in the preterite: *Jag **har varit** i Rom. Det **var** 2018 och vi **bodde** på ett litet hotell.*
 
@@ -221,7 +221,7 @@ My advice to young people is: if you don't like your education, change! It's nev
 
 **1. Pronunciation (10 min):** *har* is weak in speech: "ja-r bott", *har du* → "hardu". Shadow: *Hur länge har du bott här? Jag har aldrig varit där. Har du ätit?*
 
-**2. Transcript — "Studievägledaren" (a study counsellor; listen twice).**
+**2. Transcript — "Studievägledaren" (a study counsellor; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -336,7 +336,7 @@ Today I work in a care home. It isn't the same job as before, but I have colleag
 
 **1. Pronunciation (10 min):** *hade* is often "hadde" or just "ha'": *Jag hade redan gått* → "ja ha' redan gått". Write *hade*.
 
-**2. Transcript — "En stressig morgon på kursen" (listen twice).**
+**2. Transcript — "En stressig morgon på kursen" (listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -466,7 +466,7 @@ Adults who want to learn something new can take courses at adult education insti
 
 **1. Pronunciation (10 min):** *-ad/-at/-ade*: *bokad, bokat, bokade*. *stängd* (d is soft), *stängt*, *stängda*. Say 10 participles.
 
-**2. Transcript — "Information om en kurs" (telephone message; listen twice).**
+**2. Transcript — "Information om en kurs" (telephone message; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -589,7 +589,7 @@ Now I'm going to switch off the computer and go to bed. Tomorrow I'm working. I'
 
 **1. Pronunciation (15 min):** stress the particle. Say each with a strong stress on the second part: *tycker 'om, kommer i'håg, känner i'gen, hälsar 'på, håller 'med, stänger 'av, ser 'ut*. Then contrast: *Han hälsade 'på mig* (visited) vs *Han 'hälsade på mig* (greeted me).
 
-**2. Transcript — "Telefonsvararen" (three messages; listen twice).**
+**2. Transcript — "Telefonsvararen" (three messages; listen twice) (10 min).**
 
 <details><summary>Transcript</summary>
 
@@ -708,7 +708,7 @@ An hour later Anna answers: *"Hi Ahmed! Get well soon! I'm sending the material 
 
 **1. Pronunciation (10 min):** *Förlåt? ↗* (rising = please repeat) vs *Förlåt. ↘* (apology). Practise both.
 
-**2. Transcript — "Efter lektionen" (listen twice).**
+**2. Transcript — "Efter lektionen" (listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 

@@ -2,6 +2,8 @@
 
 [← Week 14](week_14.md) · [Master program](../SWEDISH_B1_MASTER_PROGRAM.md) · [Week 16 →](week_16.md) · [Answer key ↓](#answer-key-week-15)
 
+> **Invented content:** all people, companies, news items, notices and announcements in this file are invented for practice. Real place names and real organisations (e.g. ÅHS, Röda Korset, Mariehamns stad, landskapsregeringen) appear only as a realistic setting — the events, rules and figures attributed to them are **not** real information.
+
 **Week objectives (measured on Day 105 — Mock exam 2):**
 - A data-based analysis of Mock 1 and a personal repair plan per skill.
 - Measurable improvement in your two weakest subtests.
@@ -276,7 +278,23 @@ Read the instructions of [Mock exam 2](mock_exam_2.md) (not the tasks). Prepare 
 <a id="day-105"></a>
 ## Day 105 — Mock exam 2
 
-➡ **Do the complete [Mock exam 2](mock_exam_2.md)** with the same timing as Mock 1 (Reading 60 · Writing 55 · Listening ≈ 40 · Speaking ≈ 25 minutes, with breaks). Score reading and listening today; writing and speaking are analysed on Day 106.
+➡ **Do the complete [Mock exam 2](mock_exam_2.md)**. Writing and speaking are analysed on [Day 106](week_16.md#day-106).
+
+**Timetable — 240 minutes of work (breaks are extra and not counted):**
+
+| Block | Minutes | Activity |
+|---|---|---|
+| Warm-up | 15 | Read your phrase-bank cards (10 min) and type 5 sentences with å ä ö (5 min) — no new material |
+| Reading | 60 | Läsförståelse (the official digital test also gives 60 min) |
+| *break 15 min* | — | |
+| Writing | 60 | Skriftlig framställning, 3 tasks, **typed** (official digital test: 60 min) |
+| *break 30 min* | — | |
+| Listening | 45 | Hörförståelse (official digital test: 45 min) |
+| *break 15 min* | — | |
+| Speaking | 25 | Muntlig framställning, recorded in one file (workbook timing — OPH does not state the minutes) |
+| Scoring | 35 | Score reading and listening with the key; enter the results in the [progress tracker](progress_tracker.md). Writing and speaking are assessed on the next day. |
+| **Total** | **240** | |
+
 
 ---
 
@@ -286,6 +304,14 @@ Read the instructions of [Mock exam 2](mock_exam_2.md) (not the tasks). Prepare 
 ### Day 100
 **R3:** 1 fel 2 fel 3 rätt 4 B 5 B 6 B 7 Öppna ungdomsgården fler kvällar; låta unga bestämma aktiviteterna (spelkvällar, musik, läxhjälp). 8 Det är billigare än att reparera skador eller betala för problem senare. 9 Hushåll med låga inkomster. 10 Hyreskontrakt, uppgifter om alla inkomster, senaste kontoutdraget. 11 Om man flyttar, får nytt jobb, om någon flyttar in (2). 12 Man kan bli tvungen att betala tillbaka bidraget.
 **L3:** 1 I morgon, torsdag, kl. 14.45. 2 Listan över sina mediciner. 3 I dag före kl. 16. 4 Bussen går bara varannan timme och nästa går om 50 minuter. 5 Ungefär 20 minuter. 6 Den ena tar handdukarna, den andra maten. 7 Med 12 %. 8 Sjöfartsmuseet. 9 Ungefär lika många besökare som året innan. 10 Fler kryssningsturister och nya utställningar för barn.
+
+### Day 101 — model answers for the new timed tasks (🟨)
+**Meddelande (hund):** *Hej alla grannar! I morse klockan sju hittade jag en hund utanför vårt hus på Ålandsvägen 5. Det är en liten, brun hund med vit nos och ett rött halsband, men utan namnbricka. Den är snäll och verkar väl omhändertagen. Nu är hunden hemma hos mig i lägenhet 12. Om det är din hund, kan du ringa mig på 040 123 4567 eller knacka på hos mig efter klockan fyra. Hälsningar, Nadia*
+**Insändare (mobil i trafiken):** *Titta upp när du går över gatan! Jag anser inte att det borde vara förbjudet att använda mobilen när man går över gatan, men vi måste prata mer om problemet. För det första vore ett förbud svårt att kontrollera — polisen har viktigare saker att göra. För det andra handlar det om ansvar: vuxna måste själva förstå riskerna. Däremot borde skolorna undervisa barnen om trafiksäkerhet och mobiler, och kommunen kunde sätta upp skyltar vid övergångsställen. Visst är det farligt när människor går rakt ut på gatan med blicken i telefonen, och jag har själv nästan blivit påkörd. Men jag tror mer på information än på förbud. Fotgängare i Mariehamn*
+**Formellt brev (utflykt):** *Hej Karin! Jag heter Tomás Pérez och är pappa till Leo i klass 4B. Jag har hört att klassen ska åka på utflykt nästa månad, men vi har inte fått någon information om kostnaden. Jag undrar därför hur mycket utflykten kostar, hur man betalar och vad barnen ska ha med sig. Jag skulle också vilja veta om det behövs föräldrar som följer med. Jag vore tacksam om du kunde svara före fredag, så att vi hinner planera. Med vänliga hälsningar, Tomás Pérez, tfn 040 765 4321*
+
+### Day 102 — model replies, *Samtal: Ringa om en annons* (🟨)
+1 *Hej, jag heter Nadia. Jag ringer om cykeln i annonsen — finns den kvar?* 2 *Vad bra. Vilket skick är den i, och vad vill du ha för den?* 3 *Hmm, eftersom bromsarna måste bytas, tycker jag att hundra euro är mer rimligt. Nya bromsar kostar ju en del.* 4 *Okej, hundratjugo går bra. Kan jag komma i morgon klockan fem? Vilken adress är det?* 5 *Storagatan fem, i morgon klockan fem. Tack, vi ses då!*
 
 ### Day 103
 **Verb table:** arbeta – arbetar – arbetade – arbetat – arbeta! – arbetas · stänga – stänger – stängde – stängt – stäng! – stängs · köpa – köper – köpte – köpt – köp! – köps · bo – bor – bodde – bott – bo! – (passive not used) · skriva – skriver – skrev – skrivit – skriv! – skrivs · göra – gör – gjorde – gjort – gör! – görs · ta – tar – tog – tagit – ta! – tas · säga – säger – sa(de) – sagt – säg! – sägs · gå – går – gick – gått – gå! · vara – är – var – varit – var!

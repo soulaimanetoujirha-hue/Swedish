@@ -2,6 +2,8 @@
 
 [← Week 13](week_13.md) · [Master program](../SWEDISH_B1_MASTER_PROGRAM.md) · [Week 15 →](week_15.md) · [Answer key ↓](#answer-key-week-14)
 
+> **Invented content:** all people, companies, news items, notices and announcements in this file are invented for practice. Real place names and real organisations (e.g. ÅHS, Röda Korset, Mariehamns stad, landskapsregeringen) appear only as a realistic setting — the events, rules and figures attributed to them are **not** real information.
+
 **Week objectives (measured on Day 98 — Mock exam 1):**
 - Reading: infer meaning and guess unknown words in longer texts.
 - Listening: follow news at normal speed, including Finland-Swedish voices.
@@ -124,7 +126,7 @@ Open the official *Kriterier för bedömning av skrift* (https://www.jyu.fi/fi/f
 Take your 6 best texts from Weeks 9–13. Rate each against the checklist (level 2 / 3 / 4 per criterion). Find **one feature** you could add to each to move it towards level 4 (a counter-argument, a more precise word, a formal phrase). Rewrite two paragraphs.
 
 ### Block 3 — Listening (45 min)
-1. 🟨 **Register in speech (transcript, listen twice):**
+1. (15 min) 🟨 **Register in speech (transcript, listen twice):**
 
 <details><summary>Transcript</summary>
 
@@ -191,7 +193,7 @@ Write a "word-explanation" glossary: 15 words you often forget + a Swedish expla
 **Objectives:** become familiar with the digital test environment; type Swedish quickly and accurately; manage time on screen.
 **Review:** D-1 = Day 95; D-3 = Day 93; D-7 = Day 89; D-14 = Day 83.
 
-🟦 **Fact (OPH):** YKI tests in Finnish and Swedish will become digital at the beginning of 2027; the registration system shows whether a test is digital or paper. OPH provides digital practice tests (answers are not assessed).
+🟦 **Facts (OPH):** from the start of 2027 all YKI tests in Finnish and Swedish are **digital** — taken on a computer at the test centre; your test on 17 April 2027 is listed as a digital test. The official practice tests below are not assessed. The real test gives **60 min for reading, 60 min for writing (3 tasks) and 45 min for listening** (stated in the practice tests). Full summary: [YKI guide §1.6](yki_guide.md#16-what-to-expect-from-the-digital-yki-test-).
 
 ### Block 1 — Typing Swedish (45 min)
 1. **Keyboard (10 min):** on a Finnish/Swedish layout: **å** = key right of P, **ä** = key right of Ö, **ö** = key right of L. On other layouts, set the system keyboard to *Swedish* or *Finnish*. Practise until you don't look.
@@ -199,16 +201,16 @@ Write a "word-explanation" glossary: 15 words you often forget + a Swedish expla
 3. **Spell-check off (15 min):** type a 100-word text with spell-check turned off. Then check å ä ö and double consonants.
 
 ### Block 2 — 🟦 Official digital practice: reading (45 min)
-https://yki-uat.inspera.com/player/?assessmentRunId=571453674&context=exam — do it as a real test. Notice: how you move between questions, how you mark answers, where the timer is (if shown), how texts are displayed.
+https://yki-uat.inspera.com/player/?assessmentRunId=571453674&context=exam — do it as a real test. First set the **text size and contrast** (menu top right) and then don't change them. Notice: how you move between questions, how you mark answers, whether there is a notes/highlight function, how texts are displayed. In the real test you have 60 minutes and answers are saved automatically when time runs out.
 
 ### Block 3 — 🟦 Official digital practice: listening (45 min)
-https://yki-uat.inspera.com/player/?assessmentRunId=571452976&context=exam — use headphones; check how the audio is played and replayed.
+https://yki-uat.inspera.com/player/?assessmentRunId=571452976&context=exam — use headphones. Each task is heard twice on the recording and the file cannot be replayed; check whether pausing is possible (the instructions and the player say different things — note what you see). In the real test you have 45 minutes.
 
 ### Block 4 — 🟦 Official digital practice: speaking (45 min)
-https://yki-uat.inspera.com/player/?assessmentRunId=571454095&context=exam — check how recording starts/stops and how preparation time is shown. If the browser asks for microphone permission, allow it. Do the tasks seriously.
+https://yki-uat.inspera.com/player/?assessmentRunId=571454095&context=exam — you **see and hear** each task; follow the instructions on the recording; speak in your normal voice. Each task can be answered **only once**; at the signal (*Ping!*) click the arrow **once** to go on; you **cannot go back**. If the browser asks for microphone permission, allow it. Do the tasks seriously.
 
 ### Block 5 — 🟦 Official digital practice: writing (30 min)
-https://yki-uat.inspera.com/player/?assessmentRunId=571453902&context=exam — type your answers. Notice the text box, word counting (if any) and how much you can type in the time.
+https://yki-uat.inspera.com/player/?assessmentRunId=571453902&context=exam — type your answers to **all three** tasks. Notice the **minimum word count** of each task and the word counter. In the real test you have 60 minutes for the three tasks (in today's 30-minute block, do two tasks; do the third one in Block 6 before the notes, or in the bridge plan).
 
 ### Block 6 — Notes (30 min)
 Write in Swedish a short list: *Det här måste jag komma ihåg i det digitala provet: …* (5 points — navigation, timing, typing, audio, recording). Also note any technical problem to ask the test centre about. (If any link does not work, use the OPH page https://www.oph.fi/en/education-and-qualifications/yki-test to find the current links.)
@@ -235,24 +237,30 @@ Real audio: pick 3 items from Klartext/Yle/Ålands Radio that belong to 3 **diff
 Write 9 sentences, one per topic, each with a **subordinate clause** and at least one **B1 word** you learned in Weeks 5–11.
 
 ### Block 6 — Mock exam preparation (30 min)
-Read the instructions of [Mock exam 1](mock_exam_1.md) (do **not** look at the tasks). Prepare: quiet room, timer, headphones, recorder, paper/computer, a helper for the listening transcripts (or TTS ready). Sleep well.
+Read the instructions of [Mock exam 1](mock_exam_1.md) (do **not** look at the tasks). Prepare: quiet room, timer, headphones, recorder, a computer for typing the writing part, a helper for the listening transcripts (or TTS ready). Sleep well.
 
 ---
 
 <a id="day-98"></a>
 ## Day 98 — Mock exam 1
 
-➡ **Do the complete [Mock exam 1](mock_exam_1.md)** today (all four subtests, with breaks), following its timing. Then score it with its answer key and the 12-point grid.
+➡ **Do the complete [Mock exam 1](mock_exam_1.md)** today (all four subtests). Full analysis is tomorrow ([Day 99](week_15.md#day-99)).
 
-**Day plan (≈ 4 h of testing + breaks):**
-- 09:00–10:00 Reading (60 min)
-- 10:00–10:15 break
-- 10:15–11:10 Writing (55 min)
-- 11:10–11:40 break
-- 11:40–12:20 Listening (≈ 40 min)
-- 12:20–12:35 break
-- 12:35–13:00 Speaking (≈ 25 min, recorded)
-- Afternoon (optional, 30 min): first quick check of reading/listening scores. Full analysis is tomorrow (Day 99).
+**Timetable — 240 minutes of work (breaks are extra and not counted):**
+
+| Block | Minutes | Activity |
+|---|---|---|
+| Warm-up | 15 | Read your phrase-bank cards (10 min) and type 5 sentences with å ä ö (5 min) — no new material |
+| Reading | 60 | Läsförståelse (the official digital test also gives 60 min) |
+| *break 15 min* | — | |
+| Writing | 60 | Skriftlig framställning, 3 tasks, **typed** (official digital test: 60 min) |
+| *break 30 min* | — | |
+| Listening | 45 | Hörförståelse (official digital test: 45 min) |
+| *break 15 min* | — | |
+| Speaking | 25 | Muntlig framställning, recorded in one file (workbook timing — OPH does not state the minutes) |
+| Scoring | 35 | Score reading and listening with the key; enter the results in the [progress tracker](progress_tracker.md). Writing and speaking are assessed on the next day. |
+| **Total** | **240** | |
+
 
 ---
 

@@ -2,11 +2,13 @@
 
 [← Week 15](week_15.md) · [Master program](../SWEDISH_B1_MASTER_PROGRAM.md) · [YKI guide](yki_guide.md) · [Answer key ↓](#answer-key--mock-exam-2)
 
-> 🟨 **Original workbook practice material inspired by YKI intermediate-level task types. Not an official YKI test.** Timings and points are training choices.
+> **Invented content:** all people, companies, news items, notices and announcements in this file are invented for practice. Real place names and real organisations (e.g. ÅHS, Röda Korset, Mariehamns stad, landskapsregeringen) appear only as a realistic setting — the events, rules and figures attributed to them are **not** real information.
+
+> 🟨 **Original workbook practice material inspired by YKI intermediate-level task types. Not an official YKI test.** The number of items and the points are training choices; the reading, writing and listening times follow OPH's official digital practice tests.
 
 ## Instructions
 Same as [Mock exam 1](mock_exam_1.md#instructions): no aids, no watch, answer everything, open answers in Swedish, listening transcripts read twice by a helper/TTS (you don't see them), speaking recorded in one file.
-**Timing:** Reading 60 → break 15 → Writing 55 → break 30 → Listening ≈ 40 → break 15 → Speaking ≈ 25.
+**Timing:** Reading 60 → break 15 → Writing 60 (typed) → break 30 → Listening 45 → break 15 → Speaking 25 (see [Mock exam 1](mock_exam_1.md#instructions) for where these times come from).
 
 ---
 
@@ -47,17 +49,17 @@ Same as [Mock exam 1](mock_exam_1.md#instructions): no aids, no watch, answer ev
 
 ---
 
-## 2. Skriftlig framställning — Writing (55 min)
+## 2. Skriftlig framställning — Writing (60 min)
 
 **Task 1 — Message (≈ 15 min, 60–90 words).** *Du har varit på en fest hos en kollega. Skriv ett tackmeddelande. Berätta • vad du tyckte om festen • vad som var särskilt roligt • en sak som du glömde där • och föreslå något ni kan göra tillsammans.*
 
 **Task 2 — Insändare (≈ 25 min, 130–160 words).** *Välj ett tema och skriv dina åsikter till insändarspalten i en tidning. Motivera din åsikt på åtminstone tre olika sätt.* 1. *Små skolor i skärgården måste få finnas kvar.* 2. *Biblioteken behövs inte längre — allt finns på nätet.*
 
-**Task 3 — Formal message (≈ 15 min, 90–120 words).** *Du vill gå simskolan för vuxna (se Text 1), men kursen är på tisdagar när du jobbar. Skriv till simhallen. Berätta • vem du är • varför du är intresserad • ditt problem med tiden • fråga om två saker • hur man når dig.*
+**Task 3 — Formal message (≈ 20 min, 90–120 words).** *Du vill gå simskolan för vuxna (se Text 1), men kursen är på tisdagar när du jobbar. Skriv till simhallen. Berätta • vem du är • varför du är intresserad • ditt problem med tiden • fråga om två saker • hur man når dig.*
 
 ---
 
-## 3. Hörförståelse — Listening (≈ 40 min, 20 points)
+## 3. Hörförståelse — Listening (45 min, 20 points)
 
 ### Recording 1 — Answering-machine message (multiple choice) — questions 1–3
 
@@ -110,7 +112,7 @@ Same as [Mock exam 1](mock_exam_1.md#instructions): no aids, no watch, answer ev
 
 ---
 
-## 4. Muntlig framställning — Speaking (≈ 25 min)
+## 4. Muntlig framställning — Speaking (25 min)
 
 **Part 1 — Berätta** (1 min prep, 1½ min): *Berätta om en fest eller högtid som du minns.* (När? Var? Vilka var där? Vad hände? Varför minns du den?)
 

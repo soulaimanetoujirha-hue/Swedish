@@ -2,13 +2,15 @@
 
 [← Week 16](week_16.md) · [Master program](../SWEDISH_B1_MASTER_PROGRAM.md) · [YKI guide](yki_guide.md) · [Answer key ↓](#answer-key--final-mock-exam)
 
-> 🟨 **Original workbook practice material inspired by YKI intermediate-level task types. Not an official YKI test.** It is the closest simulation in this workbook: one part includes the **official** JYU sample audio (🟦), and the timings follow the workbook's practice timings.
+> **Invented content:** all people, companies, news items, notices and announcements in this file are invented for practice. Real place names and real organisations (e.g. ÅHS, Röda Korset, Mariehamns stad, landskapsregeringen) appear only as a realistic setting — the events, rules and figures attributed to them are **not** real information.
 
-**Day 110 — Part 1:** Reading (60 min) → break 15 → Writing (55 min).
-**Day 111 — Part 2:** Listening (≈ 40 min) → break 15 → Speaking (≈ 25 min).
+> 🟨 **Original workbook practice material inspired by YKI intermediate-level task types. Not an official YKI test.** It is the closest simulation in this workbook: one part includes the **official** JYU sample audio (🟦), and the reading, writing and listening times follow OPH's official digital practice tests (speaking: workbook estimate).
+
+**Day 110 — Part 1:** Reading (60 min) → break 15 → Writing (60 min, typed).
+**Day 111 — Part 2:** Listening (45 min) → break 15 → Speaking (25 min).
 **Day 112:** individual assessment of all four skills (see [Day 112](week_16.md#day-112)).
 
-Rules: no aids, no watch, answer everything, open answers in Swedish; listening transcripts read **twice** by a helper/TTS; speaking recorded in one file without pauses. If your real exam will be **digital**, type the writing part on a computer with spell-check off.
+Rules: no aids, no watch, answer everything, open answers in Swedish; listening transcripts read **twice** by a helper/TTS; speaking recorded in one file without pauses. Your real Swedish test on 17 April 2027 is **digital**, so type the writing part on a computer with spell-check off.
 
 ---
 
@@ -50,20 +52,20 @@ Rules: no aids, no watch, answer everything, open answers in Swedish; listening 
 
 21. Vem ska Nadia fråga efter när hon kommer? 22. Vad händer efter introduktionen? 23. Vad ska Nadia ta med? (2) 24. Hur kommer de flesta anställda till jobbet?
 
-### 2. Skriftlig framställning — Writing (55 min)
+### 2. Skriftlig framställning — Writing (60 min)
 
 **Task 1 — Message (≈ 15 min, 60–90 words).** *Du har fått ett nytt jobb. Skriv ett mejl till en vän. Berätta • vilket jobb det är • hur du fick det • vad du ska göra på jobbet • och föreslå att ni firar tillsammans.*
 
 **Task 2 — Insändare (≈ 25 min, 130–170 words).** *Välj ett tema och skriv dina åsikter till insändarspalten i en tidning. Berätta: Vad skriver du om? Vad är din åsikt? Varför? Motivera din åsikt på åtminstone tre olika sätt.*
 1. *Bilar borde förbjudas i Mariehamns centrum.* 2. *Alla som flyttar till Åland borde få en gratis svenskkurs.*
 
-**Task 3 — Formal message (≈ 15 min, 90–120 words).** *Du har bokat tid hos hälsocentralen via e-tjänsten, men du har fått två olika tider i två bekräftelser och kan inte avboka i e-tjänsten. Skriv ett meddelande till hälsocentralen. Berätta • vem du är • vad problemet är • vilken tid du vill behålla • vad du vill att de gör • hur de når dig.*
+**Task 3 — Formal message (≈ 20 min, 90–120 words).** *Du har bokat tid hos hälsocentralen via e-tjänsten, men du har fått två olika tider i två bekräftelser och kan inte avboka i e-tjänsten. Skriv ett meddelande till hälsocentralen. Berätta • vem du är • vad problemet är • vilken tid du vill behålla • vad du vill att de gör • hur de når dig.*
 
 ---
 
 ## Part 2 — Listening and speaking
 
-### 3. Hörförståelse — Listening (≈ 40 min, 19 points + official sample check)
+### 3. Hörförståelse — Listening (45 min, 19 points + official sample check)
 
 **Recording 1 — Message (multiple choice) — 1–3**
 
@@ -117,7 +119,7 @@ Play the official JYU sample: https://ykitesti.solki.jyu.fi/wp-content/uploads/2
 
 18. Vad har Olga just fått? 19. När ansökte hon? 20. Vad var svårast? 21. Hur förberedde hon sig? (2) 22. Vad betyder medborgarskapet för henne? (2)
 
-### 4. Muntlig framställning — Speaking (≈ 25 min)
+### 4. Muntlig framställning — Speaking (25 min)
 
 **Part 1 — Berätta** (1 min prep, 1½ min): *Berätta om hur ditt liv har förändrats det senaste året.* (Vad har hänt? Vad har varit svårt? Vad är du stolt över? Vilka planer har du?)
 

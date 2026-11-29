@@ -45,7 +45,7 @@ Verbs **never** change for person: *jag/du/hon/vi/de köper*.
 | preterite | *köpte* | finished time (*i går, 2019*) | 15–16, 37 |
 | perfect | *har köpt* | experience, until now (*sedan, i tre år*), result now | 36–37 |
 | pluperfect | *hade köpt* | before another past event | 38 |
-| future | *ska köpa* (plan) · *kommer att köpa* (prediction) · *tänker köpa* (intention) · present + time | | 43 |
+| future | *ska köpa* (plan/decision; also reported expectation: *Det ska regna i morgon* = according to the forecast) · *kommer att köpa* (neutral prediction) · *det blir* (future of *vara*: *Det blir kallt*) · *tänker köpa* (intention) · present + time | | 43 |
 | conditional | *skulle köpa* | would; *om* + preterite for unreal | 65 |
 | past conditional | *skulle ha köpt / hade köpt* | would have | 65 |
 
@@ -280,6 +280,8 @@ Subordinate order; yes/no → *om*; question word = subject → add *som*: *Vet 
 | Coordinating (Day 25) | Meaning |
 |---|---|
 | och · men · eller · för · så · utan | and · but · or · because · so · but rather |
+
+**för vs eftersom (Day 25):** *för* is coordinating — it follows the statement it explains (*Jag stannar hemma, för jag är sjuk*) and can start a new sentence that explains the previous one (*För jag var sjuk.*), but it cannot put a reason **before** its main clause. *eftersom* is a subjunction — use it when the reason comes first: *Eftersom jag är sjuk, stannar jag hemma.*
 
 | Subordinating (Day 29) | Meaning |
 |---|---|

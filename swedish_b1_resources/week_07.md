@@ -20,30 +20,40 @@
 
 ### Block 1 — Grammar (45 min)
 
-**Explanation.** Swedish has no single future tense. Choose by meaning:
+**Explanation.** Swedish has no special future tense. Several forms are used, and in many sentences more than one is correct. The difference is mainly **where the information comes from** and **how certain or planned it is**:
 
-| Form | Use | Example |
+| Form | Main use | Example |
 |---|---|---|
-| **ska** + infinitive | a plan, decision or arrangement (someone's will) | *Jag **ska** söka jobbet. Vi **ska** träffas klockan tre.* |
-| **kommer att** + infinitive | a prediction; something that will happen without anyone deciding | *Det **kommer att** bli kallt. Du **kommer att** tycka om jobbet.* |
-| **tänker** + infinitive | an intention ("I'm thinking of / I intend to") | *Jag **tänker** flytta i sommar.* |
-| **present** + time expression | fixed plans, very common in speech | *Jag **börjar** nya jobbet **på måndag**.* |
-| **blir** | future of *vara* (be) — "will be / will become" | *Det **blir** regn i morgon. Han **blir** glad.* |
+| **ska** + infinitive | (1) a **plan, decision or promise** — someone has decided | *Jag **ska** söka jobbet. Vi **ska** träffas klockan tre.* |
+| | (2) something that is **planned or expected according to others** — a forecast, a timetable, what people say ("is supposed to / is going to") | ***Det ska regna i morgon.** (= according to the forecast) · Det **ska** bli minus åtta i natt. · Bussen **ska** komma kvart över.* |
+| **kommer att** + infinitive | a **neutral prediction**: what the speaker thinks will happen, nobody has decided it | *Det **kommer att** regna — titta på molnen! · Du **kommer att** tycka om jobbet. · Priserna **kommer att** stiga.* |
+| **det blir** / **blir** | the future of *vara* (will be / will become) — very common for **weather, results and events** | ***Det blir** regn i morgon. Det **blir** kallt. Han **blir** glad. Det **blir** fest på lördag.* |
+| **tänker** + infinitive | an **intention** ("I'm thinking of / I intend to") | *Jag **tänker** flytta i sommar.* |
+| **present** + time expression | fixed, arranged events — very common in speech | *Jag **börjar** nya jobbet **på måndag**. Färjan **går** klockan åtta.* |
 
-- ✗ *Det ska regna i morgon* is used in speech ("it's supposed to rain"), but the neutral prediction is *Det kommer att regna / Det blir regn.*
-- In fast speech *kommer att* is often *kommer* + infinitive without *att* (*Det kommer bli bra*). In writing use **kommer att**.
-- Past of *ska* = *skulle* ("was going to"): *Jag skulle ringa, men jag glömde.*
+**Weather — three natural ways to say the same thing:**
+- ***Det ska regna i morgon.*** — natural and very common; the speaker reports what the forecast says ("it's supposed to rain").
+- ***Det blir regn i morgon.*** / ***Det blir kallt.*** — also very common, especially in forecasts themselves.
+- ***Det kommer att regna i morgon.*** — the speaker's own prediction; also correct, a little more neutral/formal.
+
+**Plans:** *ska* for your own decisions: *Jag ska ringa dig i kväll.* · *Jag kommer att ringa dig* is also correct, but it sounds more like a prediction than a promise.
+
+- In fast speech *kommer att* is often *kommer* + infinitive without *att* (*Det kommer bli bra*). In careful writing, use **kommer att**.
+- Past of *ska* = *skulle* ("was going to / was supposed to"): *Jag skulle ringa, men jag glömde.* · *Det skulle regna, men solen sken.*
 
 **Common mistakes**
-1. ✗ *Jag kommer att söka jobbet* (when it's your decision — not wrong, but *ska* sounds more natural for your own plan) → ✓ *Jag ska söka jobbet.* 2. ✗ *Det ska bli 20 grader i morgon* (forecast) → ✓ *Det blir / kommer att bli 20 grader.* 3. ✗ *Jag kommer söka* in writing → ✓ *kommer att söka*. 4. ✗ *I morgon jag ska …* → V2: ✓ *I morgon ska jag …*
+1. ✗ *Det ska att regna.* → ✓ *Det ska regna.* (no *att* after *ska*) 2. ✗ *Det kommer regna* in a formal letter → ✓ *Det kommer att regna*. 3. ✗ *Det blir att regna* → ✓ *Det blir regn* / *Det ska regna* / *Det kommer att regna*. 4. ✗ *I morgon jag ska …* → V2: ✓ *I morgon ska jag …* 5. Using *ska* for a guess about **other people's** feelings: ✗ *Du ska tycka om jobbet* (sounds like an order: "you shall like it") → ✓ *Du kommer att tycka om jobbet.*
 
-**Exercise A — ska, kommer att, tänker or present?** 1. Jag ___ ringa dig i kväll — jag lovar! 2. Titta på molnen! Det ___ ___ regna. 3. Mai ___ börja utbildningen i augusti. (fixed plan) 4. Vi ___ köpa en båt i sommar, men vi har inte bestämt oss. 5. Du ___ ___ klara testet, du har tränat mycket. 6. Kursen ___ (begin) den 9 februari. 7. I morgon ___ det kallt. (be)
+**Exercise A — ska, kommer att, blir, tänker or present?** (more than one can be correct — the key explains)
+1. Jag ___ ringa dig i kväll — jag lovar! 2. Titta på de mörka molnen! Det ___ ___ regna snart. 3. Mai ___ börja utbildningen i augusti. (fixed plan) 4. Vi ___ köpa en båt i sommar, men vi har inte bestämt oss. 5. Du ___ ___ klara testet, du har tränat mycket. 6. Kursen ___ (begin) den 9 februari. 7. I morgon ___ det kallt. (*vara*-future) 8. Enligt väderprognosen ___ det regna på lördag. (reported forecast, one word)
 
-**Exercise B — rewrite as predictions with *kommer att*.** 1. Hyrorna stiger. 2. Fler turister kommer till Åland. 3. Det blir svårt att hitta personal. 4. Färjan blir försenad.
+**Exercise B — rewrite as neutral predictions with *kommer att*.** 1. Hyrorna stiger. 2. Fler turister kommer till Åland. 3. Det blir svårt att hitta personal. 4. Färjan blir försenad.
+
+**Exercise B2 — say it three ways** (*ska / det blir / kommer att*): 1. tomorrow: snow 2. tonight: minus ten degrees 3. on Saturday: sunny weather.
 
 **Exercise C — your future:** write 6 sentences: 2 with *ska*, 2 with *tänker*, 2 with *kommer att*.
 
-**Translation →Swedish:** 1. I'm going to apply for the job. 2. It will be cold tomorrow. 3. I'm thinking of moving to Sweden. 4. You will like the new job. 5. I start on Monday.
+**Translation →Swedish:** 1. I'm going to apply for the job. 2. It will be cold tomorrow. 3. I'm thinking of moving to Sweden. 4. You will like the new job. 5. I start on Monday. 6. It's supposed to rain tomorrow (according to the forecast).
 **Translation →English:** 1. Vi ska ses klockan sju. 2. Det kommer att ta tid. 3. Jag skulle ringa, men telefonen var död. 4. Vad tänker du göra i sommar?
 
 ### Block 2 — Reading and vocabulary (45 min)
@@ -96,7 +106,7 @@ She calls Elin straight away. "I'm going to an interview!" "Congratulations! How
 
 **1. Pronunciation (10 min):** *kommer att* → "kommer å"; *ska* → "ska"; *tänker* ('tänker). Shadow 6 future sentences.
 
-**2. Transcript — "Väder och prognoser" (radio; listen twice).**
+**2. Transcript — "Väder och prognoser" (radio; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -209,7 +219,7 @@ After the interview Nadia feels satisfied. She has decided not to worry any more
 
 **1. Pronunciation (10 min):** *mig, dig, sig* = "mej, dej, sej". Shadow: *Sätt dej! Skynda dej! Hon känner sej bra. Vi lägger oss.*
 
-**2. Transcript — "Hos sjukgymnasten" (physiotherapist; listen twice).**
+**2. Transcript — "Hos sjukgymnasten" (physiotherapist; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -336,7 +346,7 @@ In many occupations in Åland you need **Swedish**, because Swedish is the offic
 
 **1. Pronunciation (10 min):** compound stress — first part strong: *'arbetsgivare, 'semesterdag, 'lönesamtal, 'busshållplats*. Say 15 compounds.
 
-**2. Transcript — "Presentation på nya jobbet" (listen twice).**
+**2. Transcript — "Presentation på nya jobbet" (listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -458,7 +468,7 @@ SJÖSERVICE AB is looking for an ACCOUNTS ASSISTANT. We are an Åland family bus
 
 **1. Pronunciation (10 min):** formal words: *tjänst* (tj!), *erfarenhet* ('erfarenhet), *noggrann*, *ansvarsfull*, *meriterande* (meri'terande).
 
-**2. Transcript — "Jobbintervjun" (listen twice).**
+**2. Transcript — "Jobbintervjun" (listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -529,7 +539,6 @@ Questions: 1. Vad har Nadia studerat? 2. Var och hur länge har hon arbetat? 3. 
 | höras | *Vi hörs!* | talk (later) |
 | kramas | *De kramades.* | hug |
 | pussas | *De pussas.* | kiss |
-| bråkas → bråka (not -s!) | | |
 | slåss | *Barnen slåss.* | fight |
 
 **Note:** the present usually ends in **-s** (not -rs): *Jag trivs* (✗ *trivers*), *Det känns bra* (✗ *kännes* is old), *Han minns*.
@@ -589,7 +598,7 @@ Questions: 1. Vad har Nadia studerat? 2. Var och hur länge har hon arbetat? 3. 
 
 **1. Pronunciation (10 min):** *trivs* (one syllable), *minns*, *finns*, *känns*, *syns*. *hoppas* ('hoppas). Shadow: *Jag trivs. Det känns bra. Vi ses!*
 
-**2. Transcript — "Lönesamtalet" (pay review conversation; listen twice).**
+**2. Transcript — "Lönesamtalet" (pay review conversation; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -706,7 +715,7 @@ On Monday Elin comes back. "The doctor said I should rest for two days, and I di
 
 **1. Pronunciation (10 min):** messages: clear numbers and names. Practise saying a phone number in pairs of digits: *040 – 123 45 67* → "noll fyrtio, ett två tre, fyrtiofem, sextisju".
 
-**2. Transcript — "Tre meddelanden" (voicemail; listen twice and take notes).**
+**2. Transcript — "Tre meddelanden" (voicemail; listen twice and take notes) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -739,7 +748,7 @@ Write each message as a short note for someone else (reported speech): *Lena rin
 ## Day 49 — Week 7 assessment
 
 ### Block 1 — Grammar test (45 min) — 30 points
-**A. Future (5):** 1. Jag ___ ringa dig i kväll (promise). 2. Det ___ ___ regna i morgon (forecast). 3. Jag ___ flytta (intention). 4. Det ___ kallt i natt (*vara*-future). 5. Jag ___ ringa, men jag glömde (past of *ska*).
+**A. Future (5):** 1. Jag ___ ringa dig i kväll (promise). 2. Det ___ ___ regna i morgon (your own prediction, two words). 3. Jag ___ flytta (intention). 4. Det ___ kallt i natt (*vara*-future). 5. Jag ___ ringa, men jag glömde (past of *ska*).
 **B. Reflexive (5):** 6. Jag känner ___ trött. 7. Vi måste skynda ___. 8. De gifte ___ i fjol. 9. *sitta/sätta sig:* Hon ___ ___ i soffan. 10. Question: *Du har bestämt dig.*
 **C. -s verbs (5):** 11. Jag ___ (hoppas) att du kommer. 12. Han ___ (trivas, past) inte. 13. Det ___ (finnas, past) ingen mjölk. 14. Vi ___ (ses) i morgon! 15. Hon har ___ (lyckas) hitta jobb.
 **D. Compounds (5):** gender + translate: 16. *arbetsplats* 17. *personalrum* 18. *lönesamtal* 19. *job interview* 20. *working hours*
@@ -803,13 +812,14 @@ Fill in the [progress tracker](progress_tracker.md).
 # Answer key — Week 7
 
 ### Day 43
-**A:** 1 ska 2 kommer att 3 ska/börjar (fixed: *börjar*) — accept *ska* 4 tänker 5 kommer att 6 börjar 7 blir
+**A:** 1 ska (a promise/your decision) 2 kommer att (your own prediction from what you see) 3 börjar or ska (both natural for a fixed plan) 4 tänker 5 kommer att (a prediction about someone else) 6 börjar (also: *ska börja*) 7 blir (also: *kommer att bli / ska bli* if you report the forecast) 8 ska
 **B:** 1 Hyrorna kommer att stiga. 2 Fler turister kommer att komma till Åland. 3 Det kommer att bli svårt att hitta personal. 4 Färjan kommer att bli försenad.
-**→Swedish:** 1 Jag ska söka jobbet. 2 Det blir (kommer att bli) kallt i morgon. 3 Jag tänker flytta till Sverige. 4 Du kommer att tycka om det nya jobbet. 5 Jag börjar på måndag.
+**B2:** 1 Det ska snöa i morgon. / Det blir snö i morgon. / Det kommer att snöa i morgon. 2 Det ska bli minus tio i natt. / Det blir minus tio grader i natt. / Det kommer att bli minus tio i natt. 3 Det ska bli soligt på lördag. / Det blir sol på lördag. / Det kommer att bli soligt på lördag.
+**→Swedish:** 1 Jag ska söka jobbet. 2 Det blir (kommer att bli / ska bli) kallt i morgon. 3 Jag tänker flytta till Sverige. 4 Du kommer att tycka om det nya jobbet. 5 Jag börjar på måndag. 6 Det ska regna i morgon.
 **→English:** 1 We'll meet at seven. 2 It will take time. 3 I was going to call, but the phone was dead. 4 What are you planning to do this summer?
 **Reading:** 1 Ekonomiassistent på Sjöservice Ab. 2 På torsdag klockan tio. 3 Läsa på om företaget, öva intervjufrågor med Göran, stryka blusen och lägga sig tidigt. 4 Han har intervjuat många sjömän. 5 Hennes utbildning, erfarenhet från hotellet och hennes svenska. 6 Att de märker att hennes svenska inte är perfekt. 7 Det blir en bra övning inför nästa intervju.
 **Listening:** 1 Arbetsmarknaden (en prognos). 2 Vård och omsorg. 3 Befolkningen blir äldre. 4 Sjöfarten. 5 Satsa på fler utbildningsplatser. 6 Språkkurser för dem som har flyttat hit. 7 Nästa vecka.
-**Knowledge check:** 1 Det kommer att regna. 2 Jag ska ringa honom. 3 Jag tänker studera. 4 blir 5 skulle
+**Knowledge check:** 1 Det kommer att regna. (also natural: *Det ska regna* if you report the forecast, *Det blir regn*) 2 Jag ska ringa honom. 3 Jag tänker studera. 4 blir 5 skulle
 
 ### Day 44
 **A:** 1 mig 2 sig 3 oss 4 er 5 sig 6 dig 7 sig

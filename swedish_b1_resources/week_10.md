@@ -41,7 +41,7 @@
 **Common mistakes**
 1. ✗ *Om du har feber, du ska stanna hemma.* → ✓ *ska du stanna hemma*. 2. ✗ *Om du kommer inte* → ✓ *Om du inte kommer*. 3. ✗ *Om jag är 30 år, flyttar jag* (certain future) → ✓ *När jag är 30 år …*
 
-**Exercise A — join with *om* (put the om-clause first).** 1. Du har ont i halsen. Drick varm te. → (note: *varmt te* — ett-word!) 2. Det regnar. Vi stannar inne. 3. Du kommer inte i tid. Tiden går till någon annan. 4. Medicinen hjälper inte. Ring läkaren.
+**Exercise A — join with *om* (put the om-clause first).** 1. Du har ont i halsen. Drick varmt te. (*te* is an ett-word → *varmt te*) 2. Det regnar. Vi stannar inne. 3. Du kommer inte i tid. Tiden går till någon annan. 4. Medicinen hjälper inte. Ring läkaren.
 
 **Exercise B — om or när?** 1. ___ jag har tid i morgon, hjälper jag dig. 2. ___ jag vaknar, dricker jag alltid kaffe. 3. ___ du inte känner dig bättre, ska du ringa. 4. ___ våren kommer, öppnar Göran stugan.
 
@@ -93,7 +93,7 @@ After the call Göran writes the time on the fridge. "If I forget it, Nadia will
 
 **1. Pronunciation (10 min):** *om*-clause intonation: rise at the comma: *Om du har 'feber ↗ | ska du stanna 'hemma ↘.*
 
-**2. Transcript — "Avboka en tid" (voicemail; listen twice).**
+**2. Transcript — "Avboka en tid" (voicemail; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -202,7 +202,7 @@ Anna smiles. "Interesting. None of you would buy a sports car." "Wouldn't that b
 
 **1. Pronunciation (10 min):** *skulle* is often reduced: "sku", "skulle jag" → "skulja". Write *skulle*!
 
-**2. Transcript — "Drömmar" (radio vox pop; invented; listen twice).**
+**2. Transcript — "Drömmar" (radio vox pop; invented; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -278,7 +278,7 @@ Questions: 1. Vad skulle mannen bli? 2. Varför? 3. Varför kan kvinnan inte bli
 **Common mistakes**
 1. ✗ *Jag väntar för bussen.* → ✓ *på bussen*. 2. ✗ *Jag lyssnar till musik* (old/formal) → ✓ *på musik*. 3. ✗ *Jag tänker om dig.* → ✓ *på dig*. 4. ✗ *Om vad pratar ni?* → ✓ *Vad pratar ni om?* 5. ✗ *Jag drömmer om segla* → ✓ *om att segla*.
 
-**Exercise A — preposition.** 1. Jag letar ___ mina nycklar. 2. Vad tänker du ___? 3. Det beror ___ vädret. 4. Hon drömmer ___ att bli läkare. 5. Barnen skrattar ___ clownen. 6. Kan du svara ___ mejlet? 7. Jag längtar ___ våren. 8. Vill du gå med ___ körén? (kören) 9. Vem väntar du ___? 10. Jag håller ___ ___ en kurs i keramik.
+**Exercise A — preposition.** 1. Jag letar ___ mina nycklar. 2. Vad tänker du ___? 3. Det beror ___ vädret. 4. Hon drömmer ___ att bli läkare. 5. Barnen skrattar ___ clownen. 6. Kan du svara ___ mejlet? 7. Jag längtar ___ våren. 8. Vill du gå med ___ kören? 9. Vem väntar du ___? 10. Jag håller ___ ___ en kurs i keramik.
 
 **Exercise B — questions with the preposition at the end.** Make questions for the bold part: 1. Jag väntar på **Elin**. 2. Boken handlar om **sjöfart**. 3. Hon tänker på **sin familj**. 4. De pratar om **valet**.
 
@@ -338,7 +338,7 @@ Göran is delighted when he hears about it. "At last! Then you can help me with 
 
 **1. Pronunciation (10 min):** compare: *Jag 'tänker på dig* (preposition unstressed) vs particle verb *Jag hälsar 'på dig* (stressed). Say 6 pairs.
 
-**2. Transcript — "Information om föreningen" (invented; listen twice).**
+**2. Transcript — "Information om föreningen" (invented; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -449,7 +449,7 @@ Birgit and I were married for thirty-five years, until she died twelve years ago
 
 **1. Official audio (15 min) 🟦:** listen to the YKI *Berätta* sample instruction: https://ykitesti.solki.jyu.fi/wp-content/uploads/2016/06/KT_PUH_KERTOMINEN-sve.mp3. Write down the instruction words you hear (*Du har en minut … Nu kan du börja tala …*).
 
-**2. Transcript — "En minnesvärd resa" (invented model answer, 90 s; listen twice).**
+**2. Transcript — "En minnesvärd resa" (invented model answer, 90 s; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -568,7 +568,7 @@ If the sleep problems continue for several weeks, you should contact the health 
 
 **1. Pronunciation (10 min):** *borde* ('borde), *föreslår* ('föreslår), *undvik* ('undvik). Advice intonation: friendly, falling.
 
-**2. Transcript — "Hälsoprogrammet i radion" (invented; listen twice).**
+**2. Transcript — "Hälsoprogrammet i radion" (invented; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -678,7 +678,7 @@ Then she tells her own news: "I wanted to wait, but … I've got the job at Sjö
 
 **2. Official audio 🟦 (10 min):** play the *Situationer* sample: https://ykitesti.solki.jyu.fi/wp-content/uploads/2016/06/KT_PUH_TILANTEITA.mp3 — answer in 20 seconds, record, listen, improve, record again.
 
-**3. Transcript — "Fem situationer" (invented; listen and react aloud after each in 20 s).**
+**3. Transcript — "Fem situationer" (invented; listen and react aloud after each in 20 s) (10 min).**
 
 <details><summary>Transcript</summary>
 

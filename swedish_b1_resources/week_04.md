@@ -110,7 +110,7 @@ In the evening they sit in the kitchen and drink glögg. "Thanks for the help," 
 
 **1. Rhythm (10 min).** Swedish has a strong stress rhythm: content words are stressed, small words are weak. Tap the table on stressed syllables: *På 'julafton 'äter vi 'skinka.* *I 'morgon kan jag 'inte.*
 
-**2. Transcript — "Vad ska ni göra i jul?" (listen twice).**
+**2. Transcript — "Vad ska ni göra i jul?" (listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -241,7 +241,7 @@ Nadia runs out. The café is on Strandgatan, opposite the harbour. It takes ten 
 
 **1. Pronunciation (10 min):** *bredvid* (stress on *-vid*: "bre-'vid"), *mitt e'mot*, *bakom* ('bakom), *framför* ('framför). Say them in sentences.
 
-**2. Transcript — "Vägbeskrivning" (directions in Mariehamn; listen twice).**
+**2. Transcript — "Vägbeskrivning" (directions in Mariehamn; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -359,7 +359,7 @@ Then they sit inside in the warmth and drink coffee. "Now Christmas is here," sa
 
 **1. Pronunciation (10 min):** contrasts: *hem – hemma, ut – ute, in – inne, upp – uppe, ner – nere*. The second form has two syllables with stress on the first.
 
-**2. Transcript — "Utrop i terminalen" (announcements; invented; listen twice).**
+**2. Transcript — "Utrop i terminalen" (announcements; invented; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -409,12 +409,22 @@ Questions: 1. Vart går färjan? 2. När skulle den gå? 3. Varför blir den fö
 - *Jag var trött, så jag **gick** och lade mig.* (subject + verb)
 - *… och sedan **öppnade vi** julklapparna.* (*sedan* is position 1 → verb → subject)
 
-**för vs eftersom:** both mean "because". *för* joins two main clauses (normal word order) and cannot start the sentence. *eftersom* starts a **subordinate clause** (Week 5) and can come first: *Eftersom jag är sjuk, stannar jag hemma.*
+**för vs eftersom — two different kinds of word, both meaning "because":**
+
+| | *för* | *eftersom* |
+|---|---|---|
+| Word class | coordinating conjunction (like *och, men*) | subjunction — starts a subordinate clause (Week 5) |
+| Normal position | **after** the statement it explains: *Jag stannar hemma, **för** jag är sjuk.* | after the main clause **or first** in the sentence: *Jag stannar hemma **eftersom** jag är sjuk.* · ***Eftersom** jag är sjuk, stannar jag hemma.* |
+| Word order after it | main-clause order: *för jag **är** sjuk* · *för då **kan** jag vila* (V2) | subordinate order: *eftersom jag **inte är** sjuk* (BIFF, Day 30) |
+| Can it start a sentence? | **Yes**, a new sentence that explains the previous one — common in speech and informal writing: *Jag stannade hemma i går. **För** jag var sjuk, faktiskt.* | Yes, and then the main clause follows with inversion. |
+| What it cannot do | It cannot introduce a reason **before** its main clause in the same sentence: ✗ *För jag är sjuk, stannar jag hemma.* | — |
+
+**Rule of thumb:** when you want to put the **reason first**, use ***eftersom*** — it is the clear, standard choice: ***Eftersom** det regnade, tog vi bussen.* After the main clause, both *för* and *eftersom* are fine; in formal writing (letters, YKI texts) *eftersom* or *därför att* often sound more careful.
 
 **utan vs men:** use *utan* only when the first part is negative and you **correct** it: *Vi åkte inte buss **utan** tog taxi.*
 
 **Common mistakes**
-1. ✗ *Jag var trött, så gick jag hem.* (inversion after så is used colloquially, but written standard:) → ✓ *så jag gick hem* (or *så då gick jag hem*). 2. ✗ *För jag är sjuk, jag stannar hemma.* → ✓ *Eftersom jag är sjuk, stannar jag hemma.* 3. ✗ *Hon är inte lärare, men läkare.* → ✓ *utan läkare*.
+1. *så* (= so, as a result): the standard pattern is **så + subject + verb**: ✓ *Jag var trött, så jag gick hem.* You will also hear and read *…, så gick jag hem* (here *så* works like *då/därför* and causes inversion) — it is not wrong, but use *så jag gick* in your own texts for now. 2. ✗ *För jag är sjuk, stannar jag hemma.* (a *för*-clause cannot come before its main clause) → ✓ *Eftersom jag är sjuk, stannar jag hemma.* — or keep *för* after the main clause: *Jag stannar hemma, för jag är sjuk.* 3. ✗ *Hon är inte lärare, men läkare.* → ✓ *utan läkare*.
 
 **Exercise A — choose the conjunction.** 1. Jag vill gå ut, ___ det regnar. 2. Vill du ha sill ___ skinka? 3. Vi åkte inte till Åbo ___ till Stockholm. 4. Det var mörkt, ___ vi tände ljus. 5. Hon är glad, ___ hon har fått ett nytt jobb. 6. Vi åt ___ drack hela kvällen.
 
@@ -474,7 +484,7 @@ Late in the evening Nadia goes up to her flat. She is full and tired, but very h
 
 **1. Pronunciation (10 min):** *och* = "ock" (or "å" in fast speech); *men* short; *eller* ('eller). Read the text aloud linking the clauses smoothly.
 
-**2. Transcript — "Julaftonssamtal" (Nadia calls her mother; listen twice).**
+**2. Transcript — "Julaftonssamtal" (Nadia calls her mother; listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
@@ -602,7 +612,7 @@ Later Lan asks: "How did you meet your friends here, Nadia?" "Mai I met on the c
 
 **1. Pronunciation (10 min):** *sin* (long i) / *sitt* (short i) / *sina*. Say 10 phrases: *sin bil, sitt hus, sina barn, hans fru, hennes man, deras son*.
 
-**2. Transcript — "Familjeprat" (listen twice).**
+**2. Transcript — "Familjeprat" (listen twice) (15 min).**
 
 <details><summary>Transcript</summary>
 
