@@ -125,8 +125,8 @@ The dates assume you start on **Monday 30 November 2026**. If you start later, k
 | 9 | 25 – 31 Jan | 2 | |
 | 10 | 1 – 7 Feb | 2 | |
 | 11 | 8 – 14 Feb | 2 | **Day 72 (Tue 9 Feb): Medis B1.2 course starts.** Day 77: Phase 2 exit test |
-| 12 | 15 – 21 Feb | 3 | YKI reading + writing |
-| 13 | 22 – 28 Feb | 3 | YKI listening + speaking. Day 84: monthly review 3 |
+| 12 | 15 – 21 Feb | 3 | YKI reading + writing. Day 84: monthly review 3 |
+| 13 | 22 – 28 Feb | 3 | YKI listening + speaking (official sample audio) |
 | 14 | 1 – 7 Mar | 3 | Digital test practice. Day 98: **Mock exam 1** |
 | 15 | 8 – 14 Mar | 3 | Day 105: **Mock exam 2** |
 | 16 | 15 – 21 Mar | 3 | **Day 106 (Mon 15 Mar): YKI registration opens — register.** Days 110–111: **Final mock exam**. Day 112: final assessment + monthly review 4 |
@@ -244,8 +244,8 @@ Do it on Day 1 (about 2 hours, without a dictionary). It has six parts: grammar 
 
 | Week | Title | Measurable objectives |
 |---|---|---|
-| [12](swedish_b1_resources/week_12.md) | YKI reading and writing | Reading: ≥ 65 % on timed practice sets with all three question types. Writing: three task types (message, *insändare*, formal letter) each meets the level-3 criteria checklist. Top-15 error clinic. |
-| [13](swedish_b1_resources/week_13.md) | YKI listening and speaking | Listening: ≥ 65 % on announcements, dialogues, interviews (heard twice). Speaking: all four task types within time limits; level-3 checklist met in ≥ 3 of 4 tasks. Monthly review 3. |
+| [12](swedish_b1_resources/week_12.md) | YKI reading and writing | Reading: ≥ 65 % on timed practice sets with all three question types. Writing: three task types (message, *insändare*, formal letter) each meets the level-3 criteria checklist. Top-15 error clinic. Monthly review 3. |
+| [13](swedish_b1_resources/week_13.md) | YKI listening and speaking | Listening: ≥ 65 % on announcements, dialogues, interviews (heard twice). Speaking: all four task types within time limits; level-3 checklist met in ≥ 3 of 4 tasks. |
 | [14](swedish_b1_resources/week_14.md) | Mixed skills and digital test | Inference in longer texts; faster speech; register; fluency strategies; OPH digital practice tests in Swedish; 9-topic vocabulary sweep. **Mock exam 1.** |
 | [15](swedish_b1_resources/week_15.md) | Analysis and repair | Mock 1 analysis; targeted repair of the two weakest skills; final grammar review; **Mock exam 2**. |
 | [16](swedish_b1_resources/week_16.md) | Final week | YKI registration; weakest-skill intensives; exam-day strategy; **Final mock exam (all four skills)**; individual assessment of each skill; bridge plan to 17 April 2027. Monthly review 4. |
@@ -398,7 +398,7 @@ G = grammar block · R = reading text · L = listening · S = speaking · W = wr
 | 81 | Thu 18 Feb | Writing task type 2: *insändare* (opinion), 3 arguments (timed) |
 | 82 | Fri 19 Feb | Writing task type 3: formal letter — *reklamation*, application, request (timed) |
 | 83 | Sat 20 Feb | Accuracy clinic: the 15 most common errors; self-editing routine |
-| 84 | Sun 21 Feb | **Week 12 assessment** (full reading set + writing task) |
+| 84 | Sun 21 Feb | **Week 12 assessment + monthly review 3** (full reading set + writing task) |
 
 ### Week 13 — YKI listening and speaking → [week_13.md](swedish_b1_resources/week_13.md)
 
@@ -410,7 +410,7 @@ G = grammar block · R = reading text · L = listening · S = speaking · W = wr
 | 88 | Thu 25 Feb | Speaking task *Samtal* (simulated phone conversations, timed replies) |
 | 89 | Fri 26 Feb | Speaking task *Situationer* (15 quick reactions, about 20 s each) |
 | 90 | Sat 27 Feb | Speaking: expressing and justifying opinions; comparing alternatives |
-| 91 | Sun 28 Feb | **Week 13 assessment + monthly review 3** (listening test + full speaking simulation) |
+| 91 | Sun 28 Feb | **Week 13 assessment** (listening test + full speaking simulation) |
 
 ### Week 14 — Mixed skills and the digital test → [week_14.md](swedish_b1_resources/week_14.md)
 
