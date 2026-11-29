@@ -118,10 +118,10 @@ def para_transform(p: str, ctx: Ctx) -> str:
             return f'::: ex\n<div class="ex-head">\n\n{blanks(one)}{facit}\n\n</div>\n{wl(int(m.group(1)))}\n:::'
     if LINES3_RE.match(s):
         return f"{blanks(s)}\n\n" + f'<div class="ex">{wl(3)}</div>'
-    m = re.search(r"(\d+)\s*[–-]\s*(\d+) words", one)
+    m = re.search(r"(\d+)\s*[–-]\s*(\d+) words", one) or re.search(r"\((?:about |ca\.? |≈ ?)?()(\d{2,3}) words", one)
     if m and (ctx.kind == "writing" or ctx.test) and int(m.group(2)) <= 300 and not s.startswith(("|", "-", "*Model", "**Model")):
         n = min(math.ceil(int(m.group(2)) / 9) + 1, 26)
-        return (f'{blanks(s)}\n\n<div class="writebox"><div class="wb-label">✎ YOUR TEXT · {m.group(1)}–{m.group(2)} WORDS</div>'
+        return (f'{blanks(s)}\n\n<div class="writebox"><div class="wb-label">✎ YOUR TEXT · {(m.group(1) + "–") if m.group(1) else "≈ "}{m.group(2)} WORDS</div>'
                 f'{wl(n, False)}</div>')
     m = re.search(r"[Ww]rite (\d+) (?:\w+ ){0,4}sentences", one)
     if m and int(m.group(1)) <= 12:
@@ -152,7 +152,7 @@ def prep_md(md: str, ctx: Ctx, transform=True) -> str:
     out = []
     for p in re.split(r"\n\s*\n", md):
         st = p.lstrip()
-        if st.startswith(("|", ">", ":::", "<", "- ", "#")) or (re.match(r"\d+\. ", st) and not st.startswith("1. ✗")):
+        if st.startswith(("|", ">", ":::", "<div", "<details", "<table", "- ", "#")) or (re.match(r"\d+\. ", st) and not st.startswith("1. ✗")):
             out.append(blanks(p)); continue
         out.append(para_transform(p, ctx))
     return "\n\n".join(out)
@@ -229,7 +229,7 @@ def howto():
   <div class="opener-title">How this book works</div>
   <div class="opener-script">läs · skriv · lyssna · prata</div>
   <div class="win" style="margin-bottom:6mm"><div class="win-bar"><span>hands_on.jpg</span><span class="ctl">— □ ×</span></div>
-    <div class="win-body"><img src="img/u20.jpg" style="height:44mm;object-fit:cover"></div></div>
+    <div class="win-body"><img src="img/u20.jpg" style="height:38mm;object-fit:cover"></div></div>
   <div class="howto-row">
     {window("ONE DAY = 240 MIN", f"<p>Every day has <strong>six blocks</strong>. The coloured bar on each day's first page shows how the 240 minutes are divided. Breaks are not counted. Mock-exam and intensive days have their own 240-minute timetable.</p><div class='legend'>{chips}</div>")}
   </div>
@@ -241,7 +241,7 @@ def howto():
     {window("TAP TO JUMP ☞", "<p>Pink dotted text is a <a href='#contents'>link</a>. Contents → week → day. <strong>facit →</strong> jumps to the answers at the end of the week, and <strong>← back</strong> takes you back to the lesson. Links to websites open in your browser.</p>")}
   </div>
   <div class="howto-row">
-    {window("BOXES", "<div class='legend'><span class='chip c-official'>OFFICIAL · YKI material from OPH/JYU</span><span class='chip c-workbook'>WORKBOOK · practice written for this book</span></div><p>Red dashed box = <strong>common mistakes</strong> · blue dashed box = <strong>transcript</strong> (listen first, read after) · pink dashed box = <strong>translation / model</strong> (check afterwards).</p>")}
+    {window("BOXES", "<div class='legend'><span class='chip c-official'>OFFICIAL = from OPH/JYU</span><span class='chip c-workbook'>WORKBOOK = practice</span></div><p>Red dashed box = <strong>common mistakes</strong> · blue dashed box = <strong>transcript</strong> (listen first, read after) · pink dashed box = <strong>translation / model</strong> (check afterwards).</p>")}
   </div>
 </section>'''
 
