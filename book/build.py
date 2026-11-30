@@ -502,12 +502,16 @@ def postprocess(soup):
 def strip_lines_in_test_keys(soup):
     for sec in soup.select("section.doc"):
         started = False
-        for el in sec.select_one(".doc-body").children if sec.select_one(".doc-body") else []:
+        kill = []
+        for el in list(sec.select_one(".doc-body").children) if sec.select_one(".doc-body") else []:
             if getattr(el, "name", None) in ("h1", "h2") and re.search(r"answer key|facit|svar", el.get_text(), re.I):
                 started = True
             if started and getattr(el, "find_all", None):
-                for x in el.find_all(class_=["wl", "rf", "writebox"]):
-                    x.decompose()
+                kill.extend(el.find_all(class_=["wl", "rf", "writebox"]))
+                if set(el.get("class", [])) & {"wl", "rf", "writebox", "ex"} and "ex" not in el.get("class", []):
+                    kill.append(el)
+        for x in kill:
+            x.decompose()
 
 
 def check_links(soup):
