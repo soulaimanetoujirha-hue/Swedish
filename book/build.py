@@ -482,6 +482,11 @@ def postprocess(soup):
             pass
         for li in ol.find_all("li", recursive=False):
             txt = li.get_text()
+            mw = re.search(r"(\d+)\s*[–-]\s*(\d+) words", txt)
+            if mw and int(mw.group(2)) <= 300 and not li.find(class_="writebox"):
+                n = min(math.ceil(int(mw.group(2)) / 9) + 1, 26)
+                li.append(BeautifulSoup(f'<div class="writebox"><div class="wb-label">✎ YOUR TEXT · {mw.group(1)}–{mw.group(2)} WORDS</div>{wl(n, False)}</div>', "html.parser"))
+                continue
             if li.find(class_="blank") or li.find(["ul", "ol"]) or len(txt) > 260:
                 continue
             if re.search(r"\(R/F\)|\(T/F\)|\bR / F\b", txt):
