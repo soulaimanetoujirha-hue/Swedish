@@ -274,7 +274,7 @@ function viewSettings() {
         <div class="field" style="flex:1"><label>I am on day (book)</label><input type="number" min="1" max="112" id="set-day" value="${S.currentDay}"></div>
         <div class="field" style="flex:1"><label>New cards per day</label><input type="number" min="0" max="200" id="set-new" value="${S.newPerDay}"></div>
       </div>
-      <div class="row"><button class="btn fill" data-savesettings>Spara</button><button class="btn" data-say="Hej! Jag heter Soul och jag bor på Åland.">🔊 Test the Swedish voice</button></div>
+      <div class="row"><button class="btn fill" data-savesettings>Spara</button><button class="btn" data-say="Hej! Jag heter Nadia och jag bor på Åland.">🔊 Test the Swedish voice</button></div>
       <p class="note">${VOICE ? "Swedish voice found: " + esc(VOICE.name) : "If you hear no Swedish voice: Samsung Settings → General management → Text-to-speech → install Swedish (Svenska) in Google Speech Services."}</p>`) +
     win("backup 💾", `
       <p class="note" style="margin-top:0">Everything is saved only in this browser on this tablet. Save a backup file now and then (e.g. to Google Drive), especially before clearing browser data.</p>
