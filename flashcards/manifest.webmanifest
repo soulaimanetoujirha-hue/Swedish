@@ -1,7 +1,7 @@
 {
-  "name": "Svenska B1 · Ordkort",
-  "short_name": "Ordkort",
-  "description": "Flashcards for the Svenska B1 16-week textbook",
+  "name": "Svenska B1 · Träning",
+  "short_name": "Svenska B1",
+  "description": "Training app for the Svenska B1 16-week textbook",
   "start_url": "./index.html#home",
   "scope": "./",
   "display": "standalone",
