@@ -21,7 +21,7 @@ const SET_IC = { table: "▦", exercise: "✎", examples: "💬", mistakes: "✗
 const SET_NAME = { table: "Table", exercise: "Exercise", examples: "Examples", mistakes: "Find the mistake", story: "Story + questions", listening: "Listen + questions", phrases: "Say it aloud" };
 
 // ------------------------------------------------------------------ state
-const defaults = { currentDay: 1, progress: {}, slots: {}, reactions: true, log: {}, lastBackup: null };
+const defaults = { currentDay: 1, progress: {}, slots: {}, crops: {}, reactions: true, log: {}, lastBackup: null };
 let S = load();
 function load() { try { return Object.assign({}, defaults, JSON.parse(localStorage.getItem(LS_KEY) || "{}")); } catch (e) { return Object.assign({}, defaults); } }
 function save() { localStorage.setItem(LS_KEY, JSON.stringify(S)); }
@@ -82,11 +82,18 @@ function pic(slot, seed) {
   const chosen = S.slots[slot] && PICS.find((p) => p.id === S.slots[slot]);
   return chosen ? chosen.url : PICS[hashNum(seed ?? slot) % PICS.length].url;
 }
-function picWin(label, url, cls = "") {
-  const body = url ? `<img src="${url}" alt="">` : `<div class="nopic">✿<br>Add your pictures<br><button class="btn" data-go="#settings">⚙ Settings</button></div>`;
-  return `<div class="win pic ${cls}"><div class="win-bar"><span>${label}</span><span class="ctl">— □ ×</span></div><div class="win-body">${body}</div></div>`;
+function cropStyle(slot) {
+  const c = slot && S.slots[slot] && S.crops[slot];
+  if (!c) return "";
+  if (c.fit) return "object-fit:contain;background:#FCE4EC";
+  return `object-position:${c.x}% ${c.y}%;transform:scale(${c.z});transform-origin:${c.x}% ${c.y}%`;
 }
-const thumb = (url) => (url ? `<img src="${url}">` : `<div class="nopic" style="padding:6px">✿</div>`);
+function picWin(label, url, cls = "", slot = "") {
+  const body = url ? `<img src="${url}" alt="" style="${cropStyle(slot)}">` : `<div class="nopic">✿<br>Add your pictures<br><button class="btn" data-go="#settings">⚙ Settings</button></div>`;
+  const adj = slot && url ? `<button class="adjust" data-go="#crop/${slot}">✎ justera</button>` : "";
+  return `<div class="win pic ${cls}"><div class="win-bar"><span>${label}</span>${adj}<span class="ctl">— □ ×</span></div><div class="win-body">${body}</div></div>`;
+}
+const thumb = (url, slot) => (url ? `<img src="${url}" style="${cropStyle(slot)}">` : `<div class="nopic" style="padding:6px">✿</div>`);
 
 // ------------------------------------------------------------------ speech
 let VOICE = null;
@@ -112,13 +119,13 @@ function viewHome() {
   const phases = PHASES.map((p) => {
     let n = 0, done = 0; BOOK.weeks.filter((w) => w.phase === p.key).forEach((w) => { const s = weekStats(w); n += s.n; done += s.done; });
     return `<button class="phasecard" style="--pc:${p.color}" data-go="#phase/${p.n}"><div class="pbar">${p.kicker}</div>
-      <div class="ppic">${thumb(pic("phase" + p.n))}</div><div class="pt">${p.title}</div><div class="ps">${p.sub}</div><div class="pbar2"><i style="width:${pct(done, n)}%"></i></div></button>`;
+      <div class="ppic">${thumb(pic("phase" + p.n), "phase" + p.n)}</div><div class="pt">${p.title}</div><div class="ps">${p.sub}</div><div class="pbar2"><i style="width:${pct(done, n)}%"></i></div></button>`;
   }).join("");
   return `<div class="opener">
     <div class="kicker">svenska_b1.exe ✿ träning</div>
     <div class="title t-xl">Svenska B1</div>
     <div class="script s-l">träna varje dag</div>
-    <div class="bigpic tilt-l">${picWin("home.jpg", pic("home"))}</div>
+    <div class="bigpic tilt-l">${picWin("home.jpg", pic("home"), "", "home")}</div>
     <div class="dayset"><span class="lbl">Jag är på</span><span class="stepper"><button data-day="-1">−</button><span class="val">Dag ${d}</span><button data-day="1">+</button></span></div>
   </div>
   <button class="bigbtn green" data-go="#train/review" ${due ? "" : "disabled"}><span>Dagens repetition<small>${due ? "what your memory needs today" : "nothing to repeat yet — train a day first"}</small></span><span class="n">${due}</span></button>
@@ -143,7 +150,7 @@ function viewPhase(n) {
   const ws = BOOK.weeks.filter((w) => w.phase === p.key);
   return topbar("#home", "svenska b1 / " + p.title.toLowerCase()) + `<div class="opener">
     <div class="kicker">${p.kicker}</div><div class="title t-xl" style="color:${p.color}">${p.title}</div><div class="script s-l">${p.sub}</div>
-    <div class="bigpic tilt-l">${picWin(`phase-${n}.jpg`, pic("phase" + n))}</div><p class="lead">${p.lead}</p></div>
+    <div class="bigpic tilt-l">${picWin(`phase-${n}.jpg`, pic("phase" + n), "", "phase" + n)}</div><p class="lead">${p.lead}</p></div>
     ${ws.map((w) => { const s = weekStats(w); const locked = w.days[0] > S.currentDay;
       return `<button class="weekcard ${locked ? "locked" : ""}" data-go="#week/${w.n}"><div class="wpic">${thumb(pic("week", "w" + w.n))}</div>
         <div class="grow"><div class="wn">Vecka ${w.n}</div><div class="wt">${esc(w.title)}</div>${w.theme ? `<div class="wth">Theme: ${esc(w.theme)}</div>` : ""}</div>
@@ -173,7 +180,7 @@ function viewDay(d) {
       const target = st.kind === "story" || st.kind === "listening" ? `#read/${sid}` : `#train/set/${sid}`;
       return `<button class="setbtn" data-go="${target}"><span class="ic">${SET_IC[st.kind]}</span><span class="st"><b>${esc(st.title)}</b><span>${SET_NAME[st.kind]}${ss.n ? " · " + ss.n : ""}</span></span><span class="pc">${ss.n ? `${ss.done}/${ss.n}` : ""}</span></button>`; }).join("");
     return `<div class="block b-${b.kind}"><div class="blockhead"><div class="tab"><span class="bl">BLOCK</span><span class="bn">${b.num}</span></div>
-      <div class="txt"><h3>${esc(b.name)}</h3><span class="min">${b.mins} min</span></div><div class="sticker">${thumb(pic(b.kind, b.kind))}</div></div>
+      <div class="txt"><h3>${esc(b.name)}</h3><span class="min">${b.mins} min</span></div><div class="sticker">${thumb(pic(b.kind, b.kind), b.kind)}</div></div>
       ${sets ? `<div class="sets">${sets}</div>` : `<div class="noset">${b.kind === "speaking" || b.kind === "writing" ? "Do this block in the book (speaking / writing)." : "Nothing to train here — do this block in the book."}</div>`}</div>`;
   }).join("");
   return topbar("#week/" + w.n, `vecka ${w.n} / dag ${d}`) + win(`day_${String(d).padStart(3, "0")}.txt`, `<div class="daytitle">
@@ -322,8 +329,65 @@ function next(grade) {
 
 // ------------------------------------------------------------------ settings
 let SLOTPICK = null;
+function pickerModal() {
+  return SLOTPICK ? `<div class="modal" data-closemodal>${win("choose a picture · " + esc(SLOTS.find((s) => s[0] === SLOTPICK)[1]), `<div class="pics"><button class="p" data-setslot="">random</button>${PICS.map((p) => `<button class="p" data-setslot="${p.id}"><img src="${p.url}"></button>`).join("")}</div>`)}</div>` : "";
+}
+
+// ------------------------------------------------------------------ adjust a picture inside its frame
+const WIDE_SLOTS = ["home", "phase1", "phase2", "phase3"];
+function viewCrop(slot) {
+  const name = (SLOTS.find((s) => s[0] === slot) || [slot, slot])[1];
+  const p = S.slots[slot] && PICS.find((x) => x.id === S.slots[slot]);
+  const back = WIDE_SLOTS.includes(slot) ? (slot === "home" ? "#home" : "#phase/" + slot.slice(-1)) : "#settings";
+  if (!p) return topbar(back, "justera bild") + win("justera · " + esc(name), `<p>First choose which picture goes here.</p><button class="btn fill" data-pickslot="${slot}">Välj bild</button>`);
+  const c = S.crops[slot] || { x: 50, y: 50, z: 1, fit: false };
+  return topbar(back, "justera bild · " + esc(name).toLowerCase()) + `
+    <p class="center muted" style="margin-top:0">Drag the picture with your finger to choose what shows. Pinch or use the slider to zoom.</p>
+    <div class="cropframe ${WIDE_SLOTS.includes(slot) ? "" : "square"}" id="cropframe">
+      <div class="win pic"><div class="win-bar"><span>${esc(name)}</span><span class="ctl">— □ ×</span></div>
+      <div class="win-body"><img id="cropimg" src="${p.url}" draggable="false" style="${cropStyle(slot)}"></div></div></div>
+    <div class="cropctl">
+      <label class="lbl">Zoom</label><input type="range" id="cropzoom" min="1" max="3" step="0.02" value="${c.z}" ${c.fit ? "disabled" : ""}>
+    </div>
+    <div class="row" style="justify-content:center;margin:14px 0">
+      <button class="btn ${c.fit ? "fill" : ""}" data-cropfit>${c.fit ? "✓ " : ""}Hela bilden</button>
+      <button class="btn" data-cropreset>Återställ</button>
+      <button class="btn" data-pickslot="${slot}">Byt bild</button>
+      <button class="btn fill" data-go="${back}">Klar ✓</button>
+    </div>`;
+}
+function attachCrop(slot) {
+  const frame = document.querySelector("#cropframe .win-body"), img = document.getElementById("cropimg"), zoom = document.getElementById("cropzoom");
+  if (!frame || !img) return;
+  const c = Object.assign({ x: 50, y: 50, z: 1, fit: false }, S.crops[slot]);
+  const apply = () => { S.crops[slot] = Object.assign({}, c); img.setAttribute("style", cropStyle(slot)); };
+  const pts = new Map(); let start = null;
+  frame.style.touchAction = "none";
+  frame.addEventListener("pointerdown", (e) => { frame.setPointerCapture(e.pointerId); pts.set(e.pointerId, { x: e.clientX, y: e.clientY }); start = { c: Object.assign({}, c), pts: new Map([...pts].map(([k, v]) => [k, Object.assign({}, v)])) }; });
+  frame.addEventListener("pointermove", (e) => {
+    if (!pts.has(e.pointerId) || c.fit) return;
+    pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    const r = frame.getBoundingClientRect();
+    if (pts.size === 1 && start.pts.size === 1) {
+      const s0 = [...start.pts.values()][0], now = pts.get(e.pointerId);
+      c.x = Math.max(0, Math.min(100, start.c.x - ((now.x - s0.x) / r.width) * 120 / c.z));
+      c.y = Math.max(0, Math.min(100, start.c.y - ((now.y - s0.y) / r.height) * 120 / c.z));
+    } else if (pts.size === 2 && start.pts.size === 2) {
+      const d = (m) => { const [a, b] = [...m.values()]; return Math.hypot(a.x - b.x, a.y - b.y); };
+      c.z = Math.max(1, Math.min(3, start.c.z * (d(pts) / d(start.pts))));
+      zoom.value = c.z;
+    }
+    apply();
+  });
+  const end = (e) => { pts.delete(e.pointerId); start = { c: Object.assign({}, c), pts: new Map([...pts].map(([k, v]) => [k, Object.assign({}, v)])) }; save(); };
+  frame.addEventListener("pointerup", end); frame.addEventListener("pointercancel", end);
+  zoom.addEventListener("input", () => { c.z = +zoom.value; apply(); save(); });
+}
+
 function viewSettings() {
-  const slot = (k, l) => { const p = S.slots[k] && PICS.find((x) => x.id === S.slots[k]); return `<button class="slot" data-pickslot="${k}"><div class="p">${p ? `<img src="${p.url}">` : "random"}</div><div class="l">${l}</div></button>`; };
+  const slot = (k, l) => { const p = S.slots[k] && PICS.find((x) => x.id === S.slots[k]);
+    return `<div class="slot"><button class="p" data-pickslot="${k}">${p ? `<img src="${p.url}" style="${cropStyle(k)}">` : "random"}</button><div class="l">${l}</div>
+      <div class="row" style="justify-content:center;gap:6px;margin-top:4px"><button class="btn mini" data-pickslot="${k}">Välj</button>${p ? `<button class="btn mini" data-go="#crop/${k}">✎ Justera</button>` : ""}</div></div>`; };
   return topbar("#home", "inställningar") +
     win("bilder ✿ your pictures", `<p class="note" style="margin-top:0">Add pictures from your gallery. They are saved only on this tablet.</p>
       <div class="pics">${PICS.map((p) => `<div class="p"><img src="${p.url}"><button class="x" data-delpic="${p.id}">×</button></div>`).join("")}</div>
@@ -337,8 +401,7 @@ function viewSettings() {
     win("backup 💾", `<p class="note" style="margin-top:0">Your progress is saved only in this app on this tablet. Save a backup file now and then (e.g. to Google Drive).</p>
       <div class="row"><button class="btn fill" data-export="0">Save backup</button><button class="btn" data-export="1">Backup with pictures</button><button class="btn" data-import>Restore</button></div>
       <p class="note">${S.lastBackup ? "Last backup: " + new Date(S.lastBackup).toLocaleDateString() : "No backup yet."}</p>`) +
-    win("om appen", `<p class="note" style="margin:0">${BOOK.items.length} training items from ${Object.keys(BOOK.days).length} days of the textbook. Review schedule: again now → 1 → 3 → 7 → 14 → 30 → 60 → 120 days.<br><button class="btn danger" data-reset style="margin-top:10px">Reset progress</button></p>`) +
-    (SLOTPICK ? `<div class="modal" data-closemodal>${win("choose a picture · " + esc(SLOTS.find((s) => s[0] === SLOTPICK)[1]), `<div class="pics"><button class="p" data-setslot="">random</button>${PICS.map((p) => `<button class="p" data-setslot="${p.id}"><img src="${p.url}"></button>`).join("")}</div>`)}</div>` : "");
+    win("om appen", `<p class="note" style="margin:0">${BOOK.items.length} training items from ${Object.keys(BOOK.days).length} days of the textbook. Review schedule: again now → 1 → 3 → 7 → 14 → 30 → 60 → 120 days.<br><button class="btn danger" data-reset style="margin-top:10px">Reset progress</button></p>`);
 }
 
 // ------------------------------------------------------------------ backup
@@ -373,17 +436,21 @@ function render() {
   else if (view === "day") html = viewDay(+a);
   else if (view === "read") html = viewRead(a);
   else if (view === "settings") html = viewSettings();
+  else if (view === "crop") html = viewCrop(a);
   else if (view === "train") { const key = a + "/" + b; if (!T || T.key !== key) startTraining(a, b); html = viewTrain(); }
   else html = viewHome();
   if (view !== "train") T = null;
-  $app.innerHTML = html;
+  $app.innerHTML = html + pickerModal();
+  if (view === "crop") attachCrop(a);
   const f = document.querySelector("#typed, .gapin"); if (f) f.focus({ preventScroll: true });
 }
 
 $app.addEventListener("click", async (e) => {
-  const el = e.target.closest("[data-go],[data-day],[data-say],[data-sayline],[data-sayall],[data-toggle],[data-key],[data-reveal],[data-rate],[data-rf],[data-addpic],[data-delpic],[data-pickslot],[data-setslot],[data-closemodal],[data-savesettings],[data-export],[data-import],[data-reset]");
+  const el = e.target.closest("[data-cropfit],[data-cropreset],[data-go],[data-day],[data-say],[data-sayline],[data-sayall],[data-toggle],[data-key],[data-reveal],[data-rate],[data-rf],[data-addpic],[data-delpic],[data-pickslot],[data-setslot],[data-closemodal],[data-savesettings],[data-export],[data-import],[data-reset]");
   if (!el) return; const d = el.dataset;
   if (d.closemodal !== undefined && e.target !== el) return; // clicks inside the picker window
+  if (d.cropfit !== undefined) { const k = location.hash.split("/")[1]; const c = Object.assign({ x: 50, y: 50, z: 1 }, S.crops[k]); c.fit = !c.fit; S.crops[k] = c; save(); render(); return; }
+  if (d.cropreset !== undefined) { const k = location.hash.split("/")[1]; delete S.crops[k]; save(); render(); return; }
   if (d.go) { go(d.go); return; }
   if (d.day) { S.currentDay = Math.min(112, Math.max(1, S.currentDay + +d.day)); save(); render(); return; }
   if (d.say !== undefined) { speak(d.say); return; }

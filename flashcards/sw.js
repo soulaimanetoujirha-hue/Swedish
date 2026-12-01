@@ -1,5 +1,5 @@
 // Offline cache for Svenska B1 · Träning. Bump VERSION when files change.
-const VERSION = "traning-v2";
+const VERSION = "traning-v3";
 const FILES = ["./", "index.html", "style.css", "app.js", "data.js", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png",
   "fonts/Nunito-400.woff2", "fonts/Nunito-700.woff2", "fonts/Nunito-800.woff2",

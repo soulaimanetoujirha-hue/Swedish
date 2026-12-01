@@ -238,3 +238,19 @@ b { color: #3A1E28; } i { color: var(--deep); } b i, i b { color: var(--cherry);
   .card .q { font-size: 28px; }
   .react { width: 110px; height: 110px; }
 }
+
+/* picture adjusting */
+.adjust { border: none; background: rgba(255,255,255,.9); color: var(--deep); font-family: "Round"; font-weight: 800; font-size: 13px; border-radius: 8px; padding: 1px 10px; margin-left: auto; margin-right: 10px; }
+.cropframe { width: min(620px, 92%); margin: 0 auto; user-select: none; }
+.cropframe .win-body { aspect-ratio: 4 / 3; overflow: hidden; cursor: grab; }
+.cropframe.square { width: min(420px, 80%); }
+.cropframe.square .win-body { aspect-ratio: 1; }
+.cropframe img { pointer-events: none; }
+.cropctl { display: flex; align-items: center; gap: 12px; width: min(620px, 92%); margin: 14px auto 0; }
+.cropctl .lbl { font-family: "Round"; font-weight: 800; color: var(--deep); }
+.cropctl input[type=range] { flex: 1; accent-color: var(--rose); height: 28px; }
+.btn.mini { padding: 3px 10px; font-size: 13px; border-width: 2px; }
+.slot .p { padding: 0; cursor: pointer; }
+
+.win.pic > .win-body { overflow: hidden; position: relative; }
+.win-bar { position: relative; z-index: 1; }
