@@ -21,7 +21,7 @@ const SET_IC = { table: "▦", exercise: "✎", examples: "💬", mistakes: "✗
 const SET_NAME = { table: "Table", exercise: "Exercise", examples: "Examples", mistakes: "Find the mistake", story: "Story + questions", listening: "Listen + questions", phrases: "Say it aloud" };
 
 // ------------------------------------------------------------------ state
-const defaults = { currentDay: 1, progress: {}, slots: {}, crops: {}, reactions: true, log: {}, lastBackup: null };
+const defaults = { currentDay: 1, progress: {}, slots: {}, crops: {}, reactions: true, voice: "book", autoplay: true, log: {}, lastBackup: null };
 let S = load();
 function load() { try { return Object.assign({}, defaults, JSON.parse(localStorage.getItem(LS_KEY) || "{}")); } catch (e) { return Object.assign({}, defaults); } }
 function save() { localStorage.setItem(LS_KEY, JSON.stringify(S)); }
@@ -99,6 +99,31 @@ const thumb = (url, slot) => (url ? `<img src="${url}" style="${cropStyle(slot)}
 let VOICE = null;
 function pickVoice() { if (!("speechSynthesis" in window)) return; const vs = speechSynthesis.getVoices(); VOICE = vs.find((v) => /^sv[-_]?SE/i.test(v.lang)) || vs.find((v) => /^sv/i.test(v.lang)) || null; }
 if ("speechSynthesis" in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+// recorded Swedish voice (audio/<id>.ogg); the tablet's own voice is only a fallback
+const PLAYER = new Audio(); let PLAYQ = [];
+PLAYER.addEventListener("ended", () => { if (PLAYQ.length) playNext(); });
+function playNext() { const { au, text } = PLAYQ.shift(); PLAYER.src = `audio/${au}.ogg`; PLAYER.play().catch(() => { if (text) speak(text); else toast("Audio not downloaded yet — go online once"); }); }
+function play(aus, texts = []) {
+  speechSynthesis?.cancel?.(); PLAYER.pause();
+  const list = (Array.isArray(aus) ? aus : [aus]).map((au, i) => ({ au, text: texts[i] || "" }));
+  if (S.voice === "tablet" || !list.some((x) => x.au)) { speak(list.map((x) => x.text).join(" ")); return; }
+  PLAYQ = list.filter((x) => x.au); playNext();
+}
+async function prefetch(aus) {
+  if (!navigator.onLine || !("caches" in window)) return;
+  const c = await caches.open("traning-audio");
+  for (const au of aus) { if (!au) continue; const url = `audio/${au}.ogg`; if (!(await c.match(url))) { try { const r = await fetch(url); if (r.ok) await c.put(url, r); } catch (e) { return; } } }
+}
+function dayAudio(d) { const out = []; (BOOK.days[d]?.blocks || []).forEach((b) => b.sets.forEach((sid) => { const st = BOOK.sets[sid]; (st.au || []).forEach((a) => out.push(a)); st.items.forEach((id) => out.push(ITEMS[id].au)); })); return out.filter(Boolean); }
+async function downloadAll() {
+  const all = [...new Set(BOOK.items.map((it) => it.au).concat(...Object.values(BOOK.sets).map((s) => s.au || [])).filter(Boolean))];
+  const c = await caches.open("traning-audio"); let n = 0;
+  const work = all.slice(); const btn = document.querySelector("[data-dlall]");
+  async function worker() { while (work.length) { const au = work.shift(); const url = `audio/${au}.ogg`; if (!(await c.match(url))) { try { const r = await fetch(url); if (r.ok) await c.put(url, r); } catch (e) {} } n++; if (btn && n % 50 === 0) btn.textContent = `Downloading… ${Math.round((100 * n) / all.length)}%`; } }
+  await Promise.all([1, 2, 3, 4, 5, 6].map(worker));
+  toast("All audio saved for offline ✓"); if (btn) btn.textContent = "✓ All audio downloaded";
+}
+
 function speak(text, rate = 0.9) {
   if (!("speechSynthesis" in window)) return toast("No speech on this device");
   speechSynthesis.cancel();
@@ -268,7 +293,7 @@ function itemView(it) {
     mode = "type"; ask = "HITTA FELET · write the correct sentence"; q = `<div class="wrongline">✗ ${it.wrong}</div>`; answer = it.right;
   } else if (it.type === "phrase") {
     mode = "say"; ask = "SÄG DET HÖGT · listen and repeat";
-    q = `<div class="q long">${it.sv}</div><div class="row" style="justify-content:center;margin-top:14px"><button class="btn blue fill" data-say="${esc(strip(it.sv))}">🔊 Lyssna</button></div>`;
+    q = `<div class="q long">${it.sv}</div><div class="row" style="justify-content:center;margin-top:14px"><button class="btn blue fill" data-say="${esc(strip(it.sv))}" data-au="${it.au || ""}">🔊 Lyssna</button></div>`;
   }
   T.mode = mode; T.answer = answer;
   const keys = `<div class="keys"><button type="button" data-key="å">å</button><button type="button" data-key="ä">ä</button><button type="button" data-key="ö">ö</button><button type="submit" class="go">Kolla ✓</button></div>`;
@@ -281,7 +306,7 @@ function itemView(it) {
     const yours = r === false && T.typed.some(Boolean) ? `<div class="yours">${esc(T.typed.join(" · "))}</div>` : "";
     const why = it.type === "fix" && it.note ? `<div class="why">${it.note}</div>` : "";
     res = `<div class="ans">${verdict}${yours}<div class="right">${answer}</div>${why}
-      <div class="row" style="justify-content:center;margin-top:8px"><button class="iconbtn" data-say="${esc(strip(sayText(it)))}">🔊</button></div></div>`;
+      <div class="row" style="justify-content:center;margin-top:8px"><button class="iconbtn" data-say="${esc(strip(sayText(it)))}" data-au="${it.au || ""}">🔊</button></div></div>`;
   }
   const reactUrl = !asking && S.reactions && T.result !== null ? pic(T.result ? "right" : "wrong", it.id + T.done) : null;
   const react = reactUrl ? `<div class="react ${T.result ? "ok" : "no"}"><img src="${reactUrl}"></div>` : "";
@@ -396,7 +421,11 @@ function viewSettings() {
       <div class="slots">${SLOTS.map(([k, l]) => slot(k, l)).join("")}</div>
       <label style="display:flex;gap:10px;align-items:center;margin-top:14px;font-weight:800"><input type="checkbox" id="reactions" ${S.reactions ? "checked" : ""} style="width:22px;height:22px"> Show a reaction picture after each answer</label>`) +
     win("studier", `<div class="field"><label>I am on day (book)</label><input type="number" min="1" max="112" id="set-day" value="${S.currentDay}"></div>
-      <div class="row"><button class="btn fill" data-savesettings>Spara</button><button class="btn" data-say="Hej! Jag heter Nadia och jag bor på Åland.">🔊 Test the Swedish voice</button></div>
+      <div class="row"><button class="btn fill" data-savesettings>Spara</button><button class="btn" data-say="Hej! Jag heter Nadia och jag bor i Mariehamn." data-au="${(BOOK.items.find((x) => /Jag heter Nadia och jag bor i Mariehamn/.test(strip(x.sv || ""))) || {}).au || ""}">🔊 Test the voice</button></div>
+      <div class="field" style="margin-top:12px"><label>Voice</label><select id="voice"><option value="book" ${S.voice !== "tablet" ? "selected" : ""}>Recorded Swedish voice (recommended)</option><option value="tablet" ${S.voice === "tablet" ? "selected" : ""}>Tablet's own voice</option></select></div>
+      <label style="display:flex;gap:10px;align-items:center;font-weight:800"><input type="checkbox" id="autoplay" ${S.autoplay ? "checked" : ""} style="width:22px;height:22px"> Play the answer automatically</label>
+      <div class="row" style="margin-top:12px"><button class="btn blue fill" data-dlall>⬇ Download all audio for offline (≈ 45 MB)</button></div>
+      <p class="note">Each day's audio is also saved automatically when you open that day online.</p>
       <p class="note">${VOICE ? "Swedish voice: " + esc(VOICE.name) : "No Swedish voice yet: Samsung Settings → General management → Text-to-speech → Google Speech Services → install Svenska."}</p>`) +
     win("backup 💾", `<p class="note" style="margin-top:0">Your progress is saved only in this app on this tablet. Save a backup file now and then (e.g. to Google Drive).</p>
       <div class="row"><button class="btn fill" data-export="0">Save backup</button><button class="btn" data-export="1">Backup with pictures</button><button class="btn" data-import>Restore</button></div>
@@ -442,20 +471,25 @@ function render() {
   if (view !== "train") T = null;
   $app.innerHTML = html + pickerModal();
   if (view === "crop") attachCrop(a);
+  if (view === "day") setTimeout(() => prefetch(dayAudio(+a)), 400);
+  if (view === "read") setTimeout(() => prefetch(BOOK.sets[a]?.au || []), 200);
+  if (view === "train" && T && T.phase === "show" && S.autoplay && T.queue.length) { const it = ITEMS[T.queue[0]]; if (it.au && it.type !== "phrase") play(it.au, [sayText(it)]); }
+  if (view === "train" && T && T.phase === "ask" && T.queue.length && ITEMS[T.queue[0]].type === "phrase" && S.autoplay) play(ITEMS[T.queue[0]].au || "", [strip(ITEMS[T.queue[0]].sv)]);
   const f = document.querySelector("#typed, .gapin"); if (f) f.focus({ preventScroll: true });
 }
 
 $app.addEventListener("click", async (e) => {
-  const el = e.target.closest("[data-cropfit],[data-cropreset],[data-go],[data-day],[data-say],[data-sayline],[data-sayall],[data-toggle],[data-key],[data-reveal],[data-rate],[data-rf],[data-addpic],[data-delpic],[data-pickslot],[data-setslot],[data-closemodal],[data-savesettings],[data-export],[data-import],[data-reset]");
+  const el = e.target.closest("[data-dlall],[data-cropfit],[data-cropreset],[data-go],[data-day],[data-say],[data-sayline],[data-sayall],[data-toggle],[data-key],[data-reveal],[data-rate],[data-rf],[data-addpic],[data-delpic],[data-pickslot],[data-setslot],[data-closemodal],[data-savesettings],[data-export],[data-import],[data-reset]");
   if (!el) return; const d = el.dataset;
   if (d.closemodal !== undefined && e.target !== el) return; // clicks inside the picker window
   if (d.cropfit !== undefined) { const k = location.hash.split("/")[1]; const c = Object.assign({ x: 50, y: 50, z: 1 }, S.crops[k]); c.fit = !c.fit; S.crops[k] = c; save(); render(); return; }
   if (d.cropreset !== undefined) { const k = location.hash.split("/")[1]; delete S.crops[k]; save(); render(); return; }
   if (d.go) { go(d.go); return; }
   if (d.day) { S.currentDay = Math.min(112, Math.max(1, S.currentDay + +d.day)); save(); render(); return; }
-  if (d.say !== undefined) { speak(d.say); return; }
-  if (d.sayline !== undefined) { speak(BOOK.sets[location.hash.split("/")[1]].text[+d.sayline]); return; }
-  if (d.sayall !== undefined) { speak(BOOK.sets[location.hash.split("/")[1]].text.join(" "), 0.85); return; }
+  if (d.dlall !== undefined) { el.textContent = "Downloading…"; downloadAll(); return; }
+  if (d.say !== undefined) { play(d.au || "", [d.say]); return; }
+  if (d.sayline !== undefined) { const st = BOOK.sets[location.hash.split("/")[1]]; play((st.au || [])[+d.sayline] || "", [st.text[+d.sayline]]); return; }
+  if (d.sayall !== undefined) { const st = BOOK.sets[location.hash.split("/")[1]]; play(st.au && st.au.length ? st.au : "", st.text); return; }
   if (d.toggle) { document.getElementById(d.toggle).classList.toggle("hidden"); return; }
   if (d.key) { const t = document.activeElement?.matches("input.gapin, #typed") ? document.activeElement : document.querySelector("#typed, .gapin"); if (t) { t.value += d.key; t.focus(); } return; }
   if (d.reveal !== undefined && T) { if (T.mode === "type" || T.mode === "cloze") check(); else { T.phase = "show"; T.result = null; render(); } return; }
@@ -471,7 +505,11 @@ $app.addEventListener("click", async (e) => {
   if (d.import !== undefined) { document.getElementById("import-input").click(); return; }
   if (d.reset !== undefined) { if (confirm("Delete all progress?") && confirm("Are you sure?")) { S.progress = {}; S.log = {}; save(); toast("Progress reset"); render(); } return; }
 });
-$app.addEventListener("change", (e) => { if (e.target.id === "reactions") { S.reactions = e.target.checked; save(); } });
+$app.addEventListener("change", (e) => {
+  if (e.target.id === "reactions") { S.reactions = e.target.checked; save(); }
+  if (e.target.id === "autoplay") { S.autoplay = e.target.checked; save(); }
+  if (e.target.id === "voice") { S.voice = e.target.value; save(); }
+});
 $app.addEventListener("submit", (e) => { e.preventDefault(); if (e.target.id === "ansform" && T) check(); });
 $app.addEventListener("keydown", (e) => { if (e.key === "Enter" && e.target.classList.contains("gapin") && T) { e.preventDefault(); check(); } });
 document.getElementById("pic-input").addEventListener("change", async (e) => {
